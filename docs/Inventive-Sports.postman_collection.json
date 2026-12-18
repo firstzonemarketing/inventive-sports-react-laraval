@@ -1,0 +1,860 @@
+{
+  "info": {
+    "name": "Inventive Sports local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "backend_url",
+      "value": "http://localhost:8000"
+    },
+    {
+      "key": "frontend_url",
+      "value": "http://localhost:5173"
+    },
+    {
+      "key": "admin_email",
+      "value": ""
+    },
+    {
+      "key": "admin_password",
+      "value": ""
+    },
+    {
+      "key": "csrf_token",
+      "value": ""
+    },
+    {
+      "key": "booking_id",
+      "value": "1"
+    },
+    {
+      "key": "new_admin_password",
+      "value": ""
+    },
+    {
+      "key": "media_id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Public homepage media",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/homepage-media"
+      }
+    },
+    {
+      "name": "Get CSRF cookie",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/sanctum/csrf-cookie"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const cookie = pm.cookies.get(\"XSRF-TOKEN\"); if (cookie) pm.collectionVariables.set(\"csrf_token\", decodeURIComponent(cookie));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/sports/categories"
+      }
+    },
+    {
+      "name": "Sports",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/sports"
+      }
+    },
+    {
+      "name": "Sport details",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/sports/chess"
+      }
+    },
+    {
+      "name": "gallery",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/gallery"
+      }
+    },
+    {
+      "name": "faqs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/faqs"
+      }
+    },
+    {
+      "name": "testimonials",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/testimonials"
+      }
+    },
+    {
+      "name": "settings",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/settings"
+      }
+    },
+    {
+      "name": "content/all",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/content/all"
+      }
+    },
+    {
+      "name": "Create demo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/demo-bookings",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Sample Student\",\n  \"school_name\": \"Sample School\",\n  \"contact_number\": \"+91 9876543210\",\n  \"email\": \"test@example.com\",\n  \"sport_id\": 1,\n  \"consent\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "Contact enquiry",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/contact-enquiries",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Sample Student\",\n  \"school_name\": \"Sample School\",\n  \"contact_number\": \"+91 9876543210\",\n  \"email\": \"test@example.com\",\n  \"consent\": true,\n  \"message\": \"Testing the local API\"\n}"
+        }
+      }
+    },
+    {
+      "name": "School enquiry",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/school-enquiries",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Sample Student\",\n  \"school_name\": \"Sample School\",\n  \"contact_number\": \"+91 9876543210\",\n  \"email\": \"test@example.com\",\n  \"consent\": true,\n  \"message\": \"Testing the local API\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Admin login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"{{admin_email}}\",\n  \"password\": \"{{admin_password}}\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get CSRF after login",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/sanctum/csrf-cookie"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const cookie = pm.cookies.get(\"XSRF-TOKEN\"); if (cookie) pm.collectionVariables.set(\"csrf_token\", decodeURIComponent(cookie));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin me",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/me"
+      }
+    },
+    {
+      "name": "Dashboard",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/dashboard"
+      }
+    },
+    {
+      "name": "List demo bookings",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/demo-bookings"
+      }
+    },
+    {
+      "name": "Update demo",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/demo-bookings/{{booking_id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Confirmed\",\n  \"admin_remarks\": \"Test\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Export demo CSV",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/demo-bookings/export"
+      }
+    },
+    {
+      "name": "Admin sports/categories",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/sports/categories"
+      }
+    },
+    {
+      "name": "Admin sports",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/sports"
+      }
+    },
+    {
+      "name": "Admin gallery",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/gallery"
+      }
+    },
+    {
+      "name": "Admin faqs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/faqs"
+      }
+    },
+    {
+      "name": "Admin testimonials",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/testimonials"
+      }
+    },
+    {
+      "name": "Admin contact-enquiries",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/contact-enquiries"
+      }
+    },
+    {
+      "name": "Admin school-enquiries",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/school-enquiries"
+      }
+    },
+    {
+      "name": "Admin content",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/content"
+      }
+    },
+    {
+      "name": "Admin settings",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/settings"
+      }
+    },
+    {
+      "name": "Admin activity-logs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/activity-logs"
+      }
+    },
+    {
+      "name": "Admin update website features",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/features",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"shop_enabled\": false,\n  \"school_programmes_enabled\": false\n}"
+        }
+      }
+    },
+    {
+      "name": "Admin change own password",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/password",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"current_password\": \"{{admin_password}}\",\n  \"password\": \"{{new_admin_password}}\",\n  \"password_confirmation\": \"{{new_admin_password}}\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Admin media library",
+      "item": [
+        {
+          "name": "List files",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/media"
+          }
+        },
+        {
+          "name": "View file and assignments",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/media/{{media_id}}"
+          }
+        },
+        {
+          "name": "Upload file",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              },
+              {
+                "key": "X-XSRF-TOKEN",
+                "value": "{{csrf_token}}"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/uploads",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Rename file",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              },
+              {
+                "key": "X-XSRF-TOKEN",
+                "value": "{{csrf_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/media/{{media_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filename\":\"Updated filename\"}"
+            }
+          }
+        },
+        {
+          "name": "Replace file",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              },
+              {
+                "key": "X-XSRF-TOKEN",
+                "value": "{{csrf_token}}"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/media/{{media_id}}/replacement",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete unassigned file",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Origin",
+                "value": "{{frontend_url}}"
+              },
+              {
+                "key": "X-XSRF-TOKEN",
+                "value": "{{csrf_token}}"
+              }
+            ],
+            "url": "{{backend_url}}/api/admin/media/{{media_id}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin logout",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Origin",
+            "value": "{{frontend_url}}"
+          },
+          {
+            "key": "X-XSRF-TOKEN",
+            "value": "{{csrf_token}}"
+          }
+        ],
+        "url": "{{backend_url}}/api/admin/logout"
+      }
+    }
+  ]
+}

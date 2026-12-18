@@ -1,0 +1,33 @@
+.academy-achievements { background: #080808; scroll-margin-top: 96px; }
+.achievement-metrics { padding-block: clamp(28px, 5vw, 64px); }
+.achievement-metrics .section-title { margin-bottom: clamp(20px, 4vw, 36px); }
+.achievement-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; }
+.achievement { display: flex; flex-direction: column-reverse; align-items: center; justify-content: flex-end; min-width: 0; gap: 6px; padding: 4px clamp(2px, 1vw, 14px); text-align: center; }
+.achievement + .achievement { border-left: 1px solid #ffffff25; }
+.achievement dt { color: #ff4952; font-size: clamp(9px, 1.25vw, 15px); font-weight: 800; line-height: 1.2; text-transform: uppercase; }
+.achievement dd { margin: 0; color: white; font: 900 clamp(23px, 5vw, 72px)/1 'Barlow Condensed', sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.achievement-plus { color: #e50914; margin-inline-start: .02em; }
+
+.partner-band { background: #fff; color: #141414; padding-block: 16px 20px; }
+.partner-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.partner-heading h3 { font: 700 clamp(25px, 4vw, 36px)/1 'Barlow Condensed', sans-serif; }
+.partner-motion-toggle { min-height: 36px; padding: 3px 10px; color: #202020; background: #fff; border: 1px solid #ccc; border-radius: 5px; font-size: 12px; }
+.partner-motion-toggle:hover { border-color: #b20710; color: #b20710; }
+.partner-viewport { overflow: hidden; }
+.partner-track { display: flex; width: max-content; animation: partner-scroll 39s linear infinite; }
+.partner-list { display: flex; flex: none; margin: 0; padding: 0; list-style: none; }
+.partner-list li { flex: 0 0 clamp(140px, 14vw, 200px); display: grid; place-items: center; padding-inline: clamp(7px, 1.15vw, 16px); }
+.partner-list img { display: block; width: 100%; height: auto; aspect-ratio: 25 / 13; object-fit: contain; }
+.partner-viewport[data-paused="true"] .partner-track { animation-play-state: paused; }
+@keyframes partner-scroll { to { transform: translateX(-50%); } }
+@media (hover: hover) { .partner-viewport:hover .partner-track { animation-play-state: paused; } }
+@media (max-width: 480px) {
+  .achievement dd { font-size: clamp(16px, 5vw, 26px); }
+  .achievement { padding-inline: 1px; }
+  .achievement dt { font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-motion-toggle, .partner-list[aria-hidden="true"] { display: none; }
+  .partner-viewport { overflow-x: auto; }
+  .partner-track { animation: none; }
+}

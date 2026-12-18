@@ -1,0 +1,353 @@
+[
+  {
+    "kind": "vision",
+    "title": "Our Vision",
+    "subtitle": "A leading Indian academy for sports and performing arts",
+    "body": "We want every child to discover their potential through thoughtful coaching, dedicated training spaces and opportunities to keep developing.",
+    "image_url": "/images/skating-speed.jpg",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "mission",
+    "title": "Our Mission",
+    "subtitle": "Build ability and character",
+    "body": "We combine sports and performing arts to help young people develop physical ability, strategic thinking, confidence and the resilience to work through setbacks.",
+    "image_url": "/images/academy-4.png",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "intro",
+    "title": "More than an academy. A foundation for life.",
+    "subtitle": null,
+    "body": "Inventive Sports & Performing Arts brings physical training and creative learning together. Students develop sport-specific skills, mental focus and confidence. Training with others strengthens habits of discipline and teamwork, and the performing arts give students room to express themselves.",
+    "image_url": "/images/skating-group.jpg",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "timeline",
+    "title": "A broad foundation",
+    "subtitle": null,
+    "body": "The initiative began with an idea for young learners in Bangalore. Give them a place to explore sports and the arts together, and make their personal development part of their training.",
+    "image_url": "/images/academy-1.png",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "timeline",
+    "title": "Training across disciplines",
+    "subtitle": null,
+    "body": "The academy brings indoor games, outdoor sports and the performing arts together, giving students several ways to discover an interest and develop it.",
+    "image_url": "/images/academy-2.png",
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "philosophy",
+    "title": "Strength and coordination",
+    "subtitle": "Football, skating and dance",
+    "body": "Practising balance, timing and controlled movement helps students build fitness and coordination.",
+    "image_url": null,
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "philosophy",
+    "title": "Focus and strategy",
+    "subtitle": "Chess and court sports",
+    "body": "Reading a position and anticipating a response develop concentration and decision-making.",
+    "image_url": null,
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "philosophy",
+    "title": "Creativity and expression",
+    "subtitle": "Dance, music and theatre",
+    "body": "Performing arts encourage students to listen, experiment, and gain confidence in expressing an idea.",
+    "image_url": null,
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "philosophy",
+    "title": "Leadership and resilience",
+    "subtitle": "Practice and performance",
+    "body": "Shared goals create opportunities to lead, support teammates and keep working when a skill takes time.",
+    "image_url": null,
+    "display_order": 40,
+    "published": true
+  },
+  {
+    "kind": "values",
+    "title": "Integrity",
+    "subtitle": null,
+    "body": "Act honestly, respect others and take responsibility for your choices.",
+    "image_url": null,
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "values",
+    "title": "Discipline",
+    "subtitle": null,
+    "body": "Show up prepared and build consistency through regular practice.",
+    "image_url": null,
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "values",
+    "title": "Resilience",
+    "subtitle": null,
+    "body": "Learn from setbacks and work toward the next improvement.",
+    "image_url": null,
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "values",
+    "title": "Teamwork",
+    "subtitle": null,
+    "body": "Communicate, collaborate and help others develop.",
+    "image_url": null,
+    "display_order": 40,
+    "published": true
+  },
+  {
+    "kind": "leadership",
+    "title": "Praveen K.",
+    "subtitle": "Founder & CEO",
+    "body": "Leads strategy, partnerships and organisational development at the academy.",
+    "image_url": "/images/about/praveen.png",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "leadership",
+    "title": "Soniya M.",
+    "subtitle": "Co-founder",
+    "body": "Helps shape the curriculum and creates an environment that supports young learners.",
+    "image_url": "/images/about/soniya.jpeg",
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "leadership",
+    "title": "Dr. Joseph Emmanuel",
+    "subtitle": "Board of Advisor",
+    "body": "Provides educational guidance and supports the holistic development of students.",
+    "image_url": "/images/about/board.jpeg",
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Binoy Kunjumon",
+    "subtitle": "Chess",
+    "body": null,
+    "image_url": "/images/about/binoy.jpeg",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Manikandan",
+    "subtitle": "Chess",
+    "body": null,
+    "image_url": "/images/about/mani.jpeg",
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Preetham VK",
+    "subtitle": "Cricket",
+    "body": null,
+    "image_url": "/images/about/pree.jpeg",
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Rakesh",
+    "subtitle": "Swimming",
+    "body": null,
+    "image_url": "/images/about/rakesh.jpeg",
+    "display_order": 40,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Jaypal",
+    "subtitle": "Skating",
+    "body": null,
+    "image_url": "/images/about/jaypal.jpeg",
+    "display_order": 50,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Yuvaraj",
+    "subtitle": "Football",
+    "body": null,
+    "image_url": "/images/about/you.jpeg",
+    "display_order": 60,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Dhanush",
+    "subtitle": "Dance",
+    "body": null,
+    "image_url": "/images/about/dhan.jpeg",
+    "display_order": 70,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Biju Prasad",
+    "subtitle": "Chess",
+    "body": null,
+    "image_url": "/images/about/biju.jpeg",
+    "display_order": 80,
+    "published": true
+  },
+  {
+    "kind": "coaches",
+    "title": "Vinod Kumar",
+    "subtitle": "Basketball",
+    "body": null,
+    "image_url": "/images/about/vinod.jpeg",
+    "display_order": 90,
+    "published": true
+  },
+  {
+    "kind": "facilities",
+    "title": "Indoor practice",
+    "subtitle": null,
+    "body": "Indoor sessions offer dedicated space for focused practice and guided instruction. Programme-specific equipment, including chess sets, supports regular training.",
+    "image_url": "/images/chess-session.jpg",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "facilities",
+    "title": "Sport-specific training areas",
+    "subtitle": null,
+    "body": "Outdoor practice uses spaces designed for the activity, including marked courts, a football turf and cricket nets.",
+    "image_url": "/images/cricket-net.jpg",
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "facilities",
+    "title": "Space for creative practice",
+    "subtitle": null,
+    "body": "Performing arts sessions bring movement, rhythm and rehearsal into training. Ask the team about space and availability for a specific programme.",
+    "image_url": null,
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "why",
+    "title": "Explore across disciplines",
+    "subtitle": null,
+    "body": "Students can follow a sport they love and try another sport or performing art. Each offers different opportunities to develop coordination, focus or expression.",
+    "image_url": "/images/skating-court.jpg",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "why",
+    "title": "Develop skills over time",
+    "subtitle": null,
+    "body": "Coaches guide students through fundamentals, repeatable practice and progressively more challenging work. Shared training builds discipline, confidence and teamwork.",
+    "image_url": "/images/chess-practice.jpg",
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "why",
+    "title": "Grow in a supportive environment",
+    "subtitle": null,
+    "body": "Students learn to take feedback, work with others and keep improving. Physical development goes hand in hand with focus, self-belief and character.",
+    "image_url": "/images/academy-6.png",
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Discover Your Interest",
+    "subtitle": null,
+    "body": "Explore a programme that suits your interests and goals.",
+    "image_url": null,
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Learn the Fundamentals",
+    "subtitle": null,
+    "body": "Start with essential movements, rules or techniques.",
+    "image_url": null,
+    "display_order": 20,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Develop Your Skills",
+    "subtitle": null,
+    "body": "Build on the basics with focused drills and guided feedback.",
+    "image_url": null,
+    "display_order": 30,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Practise and Improve",
+    "subtitle": null,
+    "body": "Repeat skills, reflect on progress and try new challenges.",
+    "image_url": null,
+    "display_order": 40,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Perform with Confidence",
+    "subtitle": null,
+    "body": "Apply what you have learned during a game, rehearsal or performance.",
+    "image_url": null,
+    "display_order": 50,
+    "published": true
+  },
+  {
+    "kind": "journey",
+    "title": "Continue Growing",
+    "subtitle": null,
+    "body": "Set a new goal and keep building your skills and confidence.",
+    "image_url": null,
+    "display_order": 60,
+    "published": true
+  },
+  {
+    "kind": "schools",
+    "title": "School Partnerships",
+    "subtitle": null,
+    "body": "We work with schools on structured sports and performing arts opportunities. Coaching support gives students ways to practise skills, build confidence and take part in creative or team activities.",
+    "image_url": "/images/academy-1.png",
+    "display_order": 10,
+    "published": true
+  },
+  {
+    "kind": "cta",
+    "title": "Your journey to excellence starts here.",
+    "subtitle": null,
+    "body": "Discover your abilities, develop your skills and grow with Inventive Sports & Performing Arts.",
+    "image_url": "/images/football-court.jpg",
+    "display_order": 10,
+    "published": true
+  }
+]

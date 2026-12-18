@@ -1,0 +1,74 @@
+{
+  "badminton": {
+    "headline": "Move Faster. React Smarter. Play Stronger.",
+    "intro": "Discover the excitement of badminton while developing precision, agility, coordination and confident movement on the court.",
+    "title": "Master the Court",
+    "objectives": "Racket grip and serving\nFootwork and recovery\nSmash and drop-shot techniques\nNet play and shot placement\nReaction speed\nMatch awareness",
+    "journey": "Grip|Hold the handle lightly and turn the racket face.\nMove|Split step, reach the shuttle and recover to centre.\nStrike|Meet the shuttle in front and vary its height.\nRally|Link a deep clear with a short drop.\nCompete|Look for open court before choosing a finish.",
+    "question": "Why return to the centre?|A balanced base lets you reach either corner without guessing the next shot.",
+    "beyond": "A precise return starts with noticing small changes in speed and direction. That habit of observing before reacting can carry into schoolwork."
+  },
+  "football": {
+    "headline": "Own the Ball. Control the Game.",
+    "intro": "Build technical football skills, teamwork and confidence through focused training, practical drills and game-based learning.",
+    "title": "More Than Just a Game",
+    "objectives": "Dribbling and ball control\nAccurate passing\nShooting and finishing\nDefensive positioning\nSpeed and agility\nTeam coordination",
+    "journey": "Control|Cushion a pass with the inside of your foot.\nPass|Find a teammate and play to their stronger side.\nMove|Run into space to offer a return pass.\nAttack|Combine with a teammate to beat a defender.\nScore|Pick a corner and finish under control.",
+    "question": "How do players practise communication?|Call for the pass, point out a free lane and check where teammates move after the ball leaves your foot.",
+    "beyond": "Offering help before someone asks is part of playing well off the ball. The same awareness makes group projects easier to share."
+  },
+  "cricket": {
+    "headline": "Build Your Technique. Own Every Innings.",
+    "intro": "Explore batting, bowling and fielding through structured practice that develops technique, coordination, confidence and game awareness.",
+    "title": "Train for Every Moment of the Game",
+    "objectives": "Batting: stance, timing, shot selection and controlled striking.\nBowling: action, accuracy, line and length.\nFielding: catching, throwing, ground fielding and positioning.",
+    "journey": "Prepare|Set a balanced stance and watch the release.\nPractise|Alternate deliveries, strokes and returns.\nRefine|Compare two lengths and adjust the footwork.\nPerform|Choose the right response as the field changes.",
+    "question": "Does training cover more than batting?|The programme also covers bowling accuracy, catching and ground fielding.",
+    "beyond": "An innings asks you to reset after every delivery. Treating one mistake as information helps students return to the next task with a clear plan."
+  },
+  "basketball": {
+    "headline": "Rise Higher. Move Faster. Play Together.",
+    "intro": "Develop ball-handling skills, movement, shooting technique and teamwork through engaging basketball training.",
+    "title": "Find Your Flow on the Court",
+    "objectives": "Dribbling with both hands\nPassing and receiving\nShooting technique\nLayups and footwork\nDefensive movement\nCourt awareness",
+    "journey": "Dribble|Keep your eyes up and switch hands.\nPass|Show a target and receive on the move.\nShoot|Set your feet and follow through.\nDefend|Slide to stay between your player and the hoop.\nExcel|Combine a change of pace with a team finish.",
+    "question": "Why practise with both hands?|Changing hands helps you protect the ball and move into space on either side of a defender.",
+    "beyond": "A player who spots an unmarked teammate learns to share responsibility. That same attention helps quieter voices contribute in a group."
+  },
+  "skating": {
+    "headline": "Find Your Balance. Build Your Speed.",
+    "intro": "Develop confidence on wheels through guided roller-skating practice focused on balance, movement, control and gradual progression.",
+    "title": "Confidence in Every Glide",
+    "objectives": "Balance and posture\nControlled pushing and gliding\nTurning and stopping\nWeight transfer\nTrack awareness\nSpeed development under supervision",
+    "journey": "Balance|Find a steady stance with soft knees.\nGlide|Push gently and coast along a straight line.\nTurn|Shift weight smoothly around a marker.\nControl|Slow down and stop inside the target area.\nAccelerate|Increase pace under supervision while keeping control.",
+    "question": "When does speed become a focus?|Practise steady glides, controlled turns and reliable stops before discussing faster drills with the coach.",
+    "beyond": "A smooth turn is built through small adjustments. Recognising those changes teaches patience when a new skill takes time."
+  },
+  "dance": {
+    "headline": "Feel the Rhythm. Express Yourself.",
+    "intro": "Discover the joy of movement, creativity and performance through dance training that encourages rhythm, coordination and self-expression.",
+    "title": "Movement That Speaks",
+    "objectives": "Rhythm and timing\nPosture and body coordination\nMovement sequences\nCreative expression\nChoreography\nGroup performance",
+    "journey": "Feel|Listen for the pulse before stepping.\nMove|Coordinate a step with a change of weight.\nExpress|Give one phrase two different moods.\nRehearse|Match spacing and timing with a partner.\nPerform|Connect the sequence from entrance to finish.",
+    "question": "How does group rehearsal work?|Dancers use shared counts and visual cues to match timing while keeping enough space to move.",
+    "beyond": "Choosing a gesture to express a feeling gives children another way to communicate. Rehearsing together also builds awareness of others."
+  },
+  "music": {
+    "headline": "Discover Your Rhythm. Find Your Voice.",
+    "intro": "Explore the world of music through listening, rhythm, creative expression and guided practice.",
+    "title": "Where Sound Becomes Expression",
+    "objectives": "Rhythm and pulse\nMusical listening\nPhrasing and repetition\nTiming and coordination\nCreative expression\nCollaborative practice",
+    "journey": "Listen|Notice where a phrase begins and ends.\nUnderstand|Identify the pulse beneath a changing rhythm.\nPractise|Repeat a short pattern at an even pace.\nCreate|Change the accents to create an answer.\nPerform|Listen for a shared start and finish.",
+    "question": "Can I practise rhythm without an instrument?|Clap a steady pulse, then tap a short response while keeping the same pace.",
+    "beyond": "Listening for another person’s cue before joining in helps students build the patience to hear an idea through before responding."
+  },
+  "theatre": {
+    "headline": "Find Your Voice. Own the Stage.",
+    "intro": "Build imagination, communication and confidence through storytelling, acting, expressive movement and collaborative theatre practice.",
+    "title": "Every Story Deserves a Stage",
+    "objectives": "Voice and articulation\nBody language\nStorytelling\nImprovisation\nCharacter development\nStage confidence",
+    "journey": "Imagine|Decide what the character wants.\nExpress|Try a line with a different emotion.\nRehearse|Use pauses to give a scene shape.\nCollaborate|Respond to a partner’s gesture or line.\nPerform|Bring the character’s choices to an audience.",
+    "question": "What is improvisation?|Start with a situation, listen to a partner and build a scene without a fixed script.",
+    "beyond": "Seeing a situation from another character’s perspective can make it easier to understand different points of view in everyday conversations."
+  }
+}

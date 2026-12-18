@@ -1,0 +1,1 @@
+<?php return ['site_url'=>env('SITE_URL',env('FRONTEND_URL','http://localhost:5173')),'shop_enabled'=>env('SHOP_ENABLED',false),'school_programmes_enabled'=>env('SCHOOL_PROGRAMMES_ENABLED',false),'booking_email'=>env('BOOKING_NOTIFICATION_EMAIL'),'admin_email'=>env('ADMIN_EMAIL'),'admin_password'=>env('ADMIN_PASSWORD')];

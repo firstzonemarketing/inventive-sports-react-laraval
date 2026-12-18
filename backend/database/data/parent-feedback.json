@@ -1,0 +1,30 @@
+{
+  "reviews": [
+    {
+      "name": "Amit Sood",
+      "role": "Parent",
+      "rating": 5,
+      "quote": "The camp inspired my son to compete! He made great friends and learned valuable teamwork skills in the outdoor programs."
+    },
+    {
+      "name": "Priya D.",
+      "role": "Parent",
+      "rating": 5,
+      "quote": "The creative sessions are engaging and fun! My child gained confidence in expressing themselves through art and drama."
+    },
+    {
+      "name": "Yuvaraj Peter",
+      "role": null,
+      "rating": 5,
+      "quote": "This learning centre has been a game-changer for me. The curriculum is very well planned, combining theory with practical exercises.",
+      "source_url": "https://maps.app.goo.gl/Ms1jAMSH2yQybWim7"
+    },
+    {
+      "name": "Shashi Kumar",
+      "role": null,
+      "rating": 5,
+      "quote": "Fantastic chess academy with skilled coaches and a great learning environment.",
+      "source_url": "https://maps.app.goo.gl/Amxbvaz3oH5kEjts6"
+    }
+  ]
+}

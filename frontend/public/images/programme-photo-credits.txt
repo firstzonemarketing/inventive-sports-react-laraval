@@ -1,0 +1,23 @@
+Programme photo credits
+
+Photographs are from public sporting and performing arts events. Each was cropped and converted to WebP.
+
+Badminton
+Creator: Sandro Halank
+Source: https://commons.wikimedia.org/wiki/File:2018-10-12_Badminton_Boys_Singles_Final_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93151.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Music
+Creator: Ministry of Youth Affairs and Sports, Government of India
+Source: https://commons.wikimedia.org/wiki/File:Master_Keshava_a_seven_year_old_Prodigy_from_Puducherry_plays_the_tabla_at_the_opening_ceremony_of_the_19th_Commonwealth_Games_2010-Delhi%2C_at_Jawaharlal_Nehru_Stadium%2C_in_New_Delhi_on_October_03%2C_2010.jpg
+License: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+
+Theatre
+Creator: DehradunArchives
+Source: https://commons.wikimedia.org/wiki/File:Andha_Yug_at_The_Doon_School.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Dance
+Creator: Ministry of Defence, Government of India
+Source: https://commons.wikimedia.org/wiki/File:Kodiyancha_Karvan_Dance_Performed_by_the_children_of_Govt._Sarvodaya_Kanya_Vidyalay%2C_Hastsal%2C_Delhi_won_the_First_Republic_Day_Award_-_2012_in_the_Best_School_Children_Item_Category.jpg
+License: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf

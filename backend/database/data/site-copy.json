@@ -1,0 +1,104 @@
+{
+  "copy": {
+    "home_welcome": "Inventive Sports & Performing Arts brings indoor games, outdoor sports and creative practice together in Bengaluru. A student might discover the quiet concentration of a chess position, the confidence that comes from learning to skate, or the pleasure of rehearsing with other performers. Each is a different way to build a skill, work with others and grow more comfortable taking on a challenge.",
+    "home_experience": "Students explore a discipline, practise a specific skill and learn to apply feedback. On a football pitch that can mean receiving the ball under pressure. In chess it can mean explaining a move. In a rehearsal it can mean listening for a cue. This attention to small, concrete improvements helps parents and students see what practice is building towards.",
+    "plan_personal": "Talk with the academy about your starting point and what you want to improve. Coaches can discuss which programme and training options suit your goals.",
+    "plan_scheduling": "Ask which sessions are available and discuss a schedule that fits school and other commitments. The academy can confirm available options when you enquire.",
+    "plan_progress": "Ask about practice priorities and how progress is monitored. Parents can discuss how to support regular practice and follow up on feedback with the coaching team.",
+    "school_intro": "Partner with Inventive Sports & Performing Arts to build sports and creative activities around the needs of your school. Tell the academy what your students currently do, what facilities you have and where specialist coaching would support your staff.",
+    "school_sport": "Structured practice can support physical education through movement, coordination and game skills. Schools can discuss coaching for individual and team activities, with session goals that reflect participation, skill development and the equipment available.",
+    "school_arts": "Dance, music and theatre can give students different ways to take part. Rehearsal and performance activities can support expression, communication and collaboration alongside physical education.",
+    "school_planning": "Share the year groups, expected participation, venue, scheduling needs and any specific learning goals in your enquiry. The academy can discuss a programme that works with your timetable, available facilities and staff.",
+    "contact_intro": "Contact the academy in Kammanahalli to discuss programme options, arrange a demo or ask about a partnership for your school. Tell us which activity you are interested in so the team can direct your enquiry.",
+    "gallery_intro": "Browse photographs from Inventive Sports and Inventive Chess Academy, including coaching, roller-skating practice, tournament play and group activities.",
+    "events_intro": "Browse published events by activity and check the listing for the venue, date and registration status before planning your visit.",
+    "shop_intro": "Explore published academy merchandise, equipment, uniforms and performance apparel. Use the product page to check current availability or send an enquiry from your cart.",
+    "demo_intro": "Tell the academy which programme you would like to try. Share your contact details and school name so the team can follow up about the next available introductory session."
+  },
+  "sports": {
+    "chess": [
+      "Chess gives players time to think ahead, recognise threats and weigh alternatives. A position can change with one move, so each exercise asks students to explain the idea behind their choice.",
+      "Begin with piece movement, check and simple mating patterns. Work through positions, play short games and review turning points with the coach. As students progress, compare candidate moves, opening principles and basic endgames.",
+      "Practise concentration, strategic thinking and decision-making under pressure. Reviewing a lost position also gives players a concrete way to learn from a mistake.",
+      "Piece movement and board vision; calculation and tactics; opening principles; endgames and game review",
+      "Does a beginner need to know the rules?|The academy lists chess as an indoor programme. Ask for an introductory session so the coach can discuss where to begin."
+    ],
+    "badminton": [
+      "Badminton combines fast reactions with controlled movement. Players learn to recover to a balanced position between shots and use placement to move an opponent around the court.",
+      "Develop a reliable grip, serve and ready position first. Practise moving to the shuttle, then build clears, drops and net returns through controlled feeds and rallies before applying them in points.",
+      "Improve coordination, reaction speed and court awareness. Rally practice also develops the patience to recover and build a point one shot at a time.",
+      "Grip and serve; split step and recovery; clears and drops; net play and rally placement",
+      "Should I bring my own racket?|Ask the academy about equipment for your first session and which racket is suitable before buying one."
+    ],
+    "football": [
+      "Football training connects individual ball control with decisions made as a team. Players learn to check the space around them, receive the ball comfortably and move to offer a teammate a passing option.",
+      "Use ball-mastery exercises and passing combinations to practise receiving, dribbling and striking. Small-sided games turn those actions into decisions about when to pass, carry the ball or move into space.",
+      "Build agility, coordination and communication. Small-sided work helps players read the game and understand how their positioning affects teammates.",
+      "First touch and passing; dribbling and finishing; movement off the ball; small-sided team play",
+      "Is football training only about matches?|Ask about the balance of technique exercises and game play for the group you are considering."
+    ],
+    "cricket": [
+      "Cricket asks players to switch between patient observation and quick execution. The programme introduces the different responsibilities involved in batting, bowling and fielding so learners can understand how each contribution shapes an innings.",
+      "Start with a balanced batting stance, controlled striking and a repeatable bowling action. Use net practice and fielding drills to work on line and length, catching and accurate returns.",
+      "Build hand–eye coordination and judgement. Practising under different deliveries helps players adapt instead of relying on the same shot or response.",
+      "Batting setup and timing; bowling accuracy; catching and throwing; net practice and running decisions",
+      "What equipment should I bring to cricket?|Contact the academy to confirm the equipment and protective kit required for your session."
+    ],
+    "basketball": [
+      "Basketball brings together ball handling, body control and quick decisions in shared space. Students learn to keep their heads up, handle pressure and stay involved when they are away from the ball.",
+      "Practise controlled dribbling, passing and catching, then build shooting form and lay-up footwork. Introduce defensive movement and spacing in small-group drills and games.",
+      "Develop balance, agility and coordination while learning to communicate, share possession and respond to changing situations.",
+      "Dribbling with both hands; passing and receiving; shooting and lay-ups; defence and spacing",
+      "Can I enquire about beginner basketball?|Use the demo form to share your current experience so the academy can discuss a suitable starting point."
+    ],
+    "skating": [
+      "Roller skating rewards balance and control before speed. The academy footage shows training on marked outdoor surfaces, where skaters can practise posture and movement with defined lines to follow.",
+      "Start with a stable stance, safe stopping and controlled strides. Build turning, weight transfer and recovery before progressing to faster laps or more demanding drills with coaching guidance.",
+      "Improve balance, lower-body coordination and confidence in movement. Repetition helps skaters stay composed and regain control after a change in direction.",
+      "Protective equipment and stance; controlled push and glide; stopping and turning; track awareness",
+      "What protective equipment is needed?|Ask the academy to confirm the required helmet, pads and skate setup before attending."
+    ],
+    "swimming": [
+      "The swimming programme develops confidence and control in the water. Skills such as floating, breathing and maintaining a streamlined body position provide the foundation for more coordinated strokes.",
+      "Work on breathing and body position before combining kicking and arm action. Coaches can adapt exercises to your current water confidence and stroke technique.",
+      "Develop whole-body coordination, endurance and more efficient movement through the water. Learning to manage breathing also gives swimmers a clear measure of progress.",
+      "Water confidence and floating; breathing and streamlining; kick and arm coordination; stroke development",
+      "What if I am new to swimming?|Tell the academy about your water confidence and previous experience when booking so staff can discuss the right starting point."
+    ],
+    "dance": [
+      "Dance gives students a way to explore movement, timing and expression. It connects the control developed in physical training with the creative choices involved in interpreting music and performing with others.",
+      "Use warm-ups and short sequences to work on posture, alignment and timing. Rehearse transitions, practise remembering a phrase and use feedback to refine movement quality.",
+      "Develop coordination, rhythm and expressive confidence. Ensemble work teaches dancers to listen, keep time and stay aware of other performers.",
+      "Posture and alignment; rhythm and timing; learning a movement phrase; ensemble rehearsal",
+      "Which styles are currently available?|Ask the academy which styles and group formats are running when you enquire."
+    ],
+    "music": [
+      "The music programme gives learners a space to listen closely, work with rhythm and build confidence through practice. Students can discuss their interests with the academy before choosing a suitable route into musical study.",
+      "Develop a steady pulse, listen for changes in sound and work through short musical phrases. Repeat passages in manageable sections and practise keeping time with others where applicable.",
+      "Strengthen listening, concentration and creative expression. Focused repetition helps students notice and improve specific details rather than simply playing through a piece.",
+      "Pulse and rhythm; listening exercises; phrasing and repetition; shared timing",
+      "Which instruments or vocal options are available?|Ask the academy to confirm the instruments, vocal options and coaching currently offered."
+    ],
+    "theatre": [
+      "Theatre gives students opportunities to tell a story through voice, movement and collaboration. It develops the confidence to address an audience and the discipline to listen and respond to other performers.",
+      "Explore voice projection, clear speech, improvisation and character choices. Rehearse short scenes and apply feedback to timing, delivery and interaction with scene partners.",
+      "Develop communication, imagination and audience awareness. Working on a shared scene also helps students cooperate and make thoughtful choices under pressure.",
+      "Voice and articulation; expressive movement; improvisation and character; scene rehearsal",
+      "Is stage experience necessary to enquire?|Tell the academy about your interests and previous experience so they can discuss suitable activities."
+    ]
+  },
+  "about": {
+    "Our Vision": "Inventive Sports & Performing Arts aims to give young people in India access to quality sports and creative education. The academy wants children to discover their strengths through clear instruction, suitable training environments and opportunities to practise over time. Bringing sports and the arts together gives students more than one route to develop confidence, whether they are learning to read a chess position, move with a team or prepare for a performance.",
+    "Our Mission": "The academy brings grassroots sports coaching and performing arts into a multidisciplinary training environment. Its approach develops physical skills, strategic thinking and creative expression alongside the habits students need to keep going when learning gets difficult. Coaching and rehearsal create opportunities to take feedback, practise responsibly and contribute to a group, so personal development is part of the work students do in each session.",
+    "More than an academy. A foundation for life.": "Inventive Sports & Performing Arts brings indoor games, outdoor sports and creative disciplines together in Kammanahalli. A student can exercise concentration through chess, practise balance and coordination through skating, or build expression through dance, music and theatre. The academy treats those activities as complementary: each gives students a setting in which to make decisions, practise with purpose and work with other people.",
+    "A broad foundation": "The academy took shape around a question: how could young people in Bengaluru develop through both sport and the arts? Its approach brings physical training, decision-making and creative practice into the same learning environment. Students can commit to a discipline while seeing how skills such as timing, perseverance and teamwork transfer across activities.",
+    "Training across disciplines": "The academy combines indoor games, outdoor sports and performing arts. This gives young learners opportunities to explore interests that call for different skills: patience at a chessboard, coordinated movement on a court or track, and confidence interpreting a piece of music or rehearsing a scene.",
+    "Integrity": "Coaches can model fair play by making expectations clear and applying them consistently. Students practise integrity when they respect an opponent, acknowledge a mistake, follow shared safety rules and give others credit for their work.",
+    "Discipline": "Students build discipline by arriving ready to practise, following instructions and repeating difficult skills with care. Coaches can make that work purposeful by setting priorities for a session and explaining how each exercise contributes to progress.",
+    "Resilience": "A missed shot, a lost game or an awkward rehearsal gives a student something specific to improve. The academy encourages learners to reflect on what happened, respond to feedback and make another attempt with a clear goal.",
+    "Teamwork": "Teamwork is visible in the pass that helps another player and the cue that keeps an ensemble together. Students practise communicating, sharing responsibility and supporting others while working towards a shared result.",
+    "Praveen K.": "Praveen leads the organisational direction of Inventive Sports & Performing Arts. His work connects the academy's long-term vision with decisions about partnerships, programme direction and growth. As Founder and CEO, he guides the development of an institution that gives young people opportunities across sports and performing arts.",
+    "Soniya M.": "Soniya contributes to the development of the curriculum and the way the academy supports young talent. Her work brings creative learning into the programme and helps shape an environment where students can try unfamiliar skills, respond to guidance and build confidence through practice.",
+    "Dr. Joseph Emmanuel": "Dr. Joseph Emmanuel advises the academy on educational strategy and holistic student development. His guidance connects sports and performing arts with broader objectives for young learners, including physical development, concentration, collaboration and confidence."
+  }
+}

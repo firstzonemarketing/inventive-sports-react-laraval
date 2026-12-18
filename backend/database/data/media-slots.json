@@ -1,0 +1,12 @@
+{
+  "logo_url": "/images/inventive-logo.png",
+  "favicon_url": "/favicon.ico",
+  "apple_touch_icon": "/apple-touch-icon.png",
+  "hero_video": "/videos/hero.mp4",
+  "hero_poster": "/images/academy-4.png",
+  "home_welcome_image": "/images/academy-4.png",
+  "home_skating_image": "/images/skating-action.webp",
+  "home_chess_image": "/images/chess-training.webp",
+  "school_programmes_image": "/images/academy-5.png",
+  "fallback_image": "/images/academy-4.png"
+}

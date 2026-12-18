@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import react from '@vitejs/plugin-react';export default defineConfig({plugins:[react()],server:{port:5173,proxy:{'/sitemap.xml':'http://localhost:8000','/site-share-image':'http://localhost:8000'}},preview:{proxy:{'/sitemap.xml':'http://localhost:8000','/site-share-image':'http://localhost:8000'}}});

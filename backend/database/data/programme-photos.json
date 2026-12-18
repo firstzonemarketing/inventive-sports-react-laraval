@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "badminton",
+    "file": "badminton-study.jpg",
+    "title": "School badminton practice in Thailand",
+    "source": "https://commons.wikimedia.org/wiki/File%3AStudents_badminton_2.jpg",
+    "credit": "Love Krittaya",
+    "license": "Public domain"
+  },
+  {
+    "slug": "football",
+    "file": "football-study.jpg",
+    "title": "Young footballers lining up in Howrah",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABengali_children_lining_up_before_the_kickoff_of_football_training%2C_in_Domjur%2C_Howrah.jpg",
+    "credit": "Billjones94",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "slug": "cricket",
+    "file": "cricket-study.jpg",
+    "title": "Batting in indoor nets",
+    "source": "https://commons.wikimedia.org/wiki/File%3AIndoor_cricket.jpg",
+    "credit": "Cricnets",
+    "license": "CC0"
+  },
+  {
+    "slug": "dance",
+    "file": "dance-study.jpg",
+    "title": "Dancers at a school celebration",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASchool_cultural_ceremony.jpg",
+    "credit": "LizzyStev",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "slug": "music",
+    "file": "music-study.jpg",
+    "title": "A percussion performance",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGirl_plays_the_tabla.jpg",
+    "credit": "Yasseralghol",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "slug": "theatre",
+    "file": "theatre-study.jpg",
+    "title": "Students performing a school play",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_school_play.jpg",
+    "credit": "Hakamal",
+    "license": "CC0"
+  },
+  {
+    "slug": "basketball",
+    "file": "basketball-study.jpg",
+    "title": "Basketball practice in the Philippines",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2419Children_playing_basketball_in_the_Philippines_01.jpg",
+    "credit": "JFVelasquez Floro",
+    "license": "CC0"
+  },
+  {
+    "slug": "music",
+    "file": "percussion-study.jpg",
+    "title": "Young drummer in Chennai",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAn_Indian_child_playing_a_drum%2C_music_of_India.jpg",
+    "credit": "Sudhamshu Hebbar",
+    "license": "CC BY 2.0"
+  }
+]
