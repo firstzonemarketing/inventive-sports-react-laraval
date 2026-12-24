@@ -30,11 +30,27 @@ class SiteMedia
                 $references[] = ['table' => $table, 'id' => $id];
             }
         }
+        if (!\Illuminate\Support\Facades\Schema::hasTable('site_sections')) return $references;
+        foreach (DB::table('site_sections')->get() as $section) {
+            if (in_array($url, array_column(json_decode($section->items, true), 'media'), true)) {
+                $references[] = ['table' => 'site_sections', 'key' => $section->name];
+            }
+        }
         return $references;
     }
 
     public static function replaceReferences(string $before, string $after): void
     {
+        foreach (\Illuminate\Support\Facades\Schema::hasTable('site_sections') ? DB::table('site_sections')->lockForUpdate()->get() : [] as $section) {
+            $items = json_decode($section->items, true);
+            if (!in_array($before, array_column($items, 'media'), true)) continue;
+            foreach ($items as $i => $item) {
+                if (($item['media'] ?? null) === $before) $items[$i]['media'] = $after;
+            }
+            DB::table('site_sections')->where('name', $section->name)->update([
+                'items' => json_encode($items), 'revision' => $section->revision + 1,
+            ]);
+        }
         DB::table('website_settings')->whereIn('key', self::SLOTS)->where('value', $before)
             ->update(['value' => $after, 'updated_at' => now()]);
         foreach (self::IMAGE_TABLES as $table) {

@@ -1,3 +1,4 @@
+import {useWording} from './SiteLayout';
 import {useEffect, useMemo, useRef, useState} from 'react';
 import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
@@ -23,6 +24,8 @@ function PartnerList({partners, duplicate = false}: {partners: Partner[]; duplic
 }
 
 export function AcademyAchievements() {
+  const wording = useWording("Achievements_AcademyAchievements");
+
   const about = useQuery({queryKey: ['homepage-media'], queryFn: () => get<AboutEntry[]>('/homepage-media')});
   const achievements = useMemo(() => (about.data ?? [])
     .filter(entry => entry.kind === 'achievement')
@@ -61,7 +64,7 @@ export function AcademyAchievements() {
 
   return <section id="academy-achievements" tabIndex={-1} className="academy-achievements" aria-labelledby="achievement-title">
     {achievements.length > 0 && <div className="container achievement-metrics">
-      <h2 id="achievement-title" className="section-title">Academy Achievements</h2>
+      <h2 id="achievement-title" className="section-title">{wording("academy_achievements")}</h2>
       <dl ref={counters} className="achievement-row">
         {achievements.map(({label, value}) => <div key={label} className="achievement">
           <dt>{label}</dt>
@@ -75,9 +78,9 @@ export function AcademyAchievements() {
     {partners.length > 0 && <div className="partner-band" aria-labelledby="partners-title">
       <div className="container">
         <div className="partner-heading">
-          <h3 id="partners-title">Trusted Partners</h3>
+          <h3 id="partners-title">{wording("trusted_partners")}</h3>
           <button type="button" className="partner-motion-toggle" onClick={() => setPaused(current => !current)}
-            aria-controls="partner-logos">{paused ? 'Resume logo scroll' : 'Pause logo scroll'}</button>
+            aria-controls="partner-logos">{paused ? wording("resume_logo_scroll") : wording("pause_logo_scroll")}</button>
         </div>
         <div id="partner-logos" className="partner-viewport" data-paused={paused}>
           <div className="partner-track"><PartnerList partners={partners}/><PartnerList partners={partners} duplicate/></div>

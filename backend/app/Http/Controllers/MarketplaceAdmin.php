@@ -12,10 +12,10 @@ trait MarketplaceAdmin
 {
     private function marketplaceRules(string $resource, array $slug, array $image, array $published): array
     {
-        $named = ['name' => 'required|string|max:150', 'slug' => $slug];
+        $named = ['display_order' => 'sometimes|integer|min:0|max:10000', 'name' => 'required|string|max:150', 'slug' => $slug];
         $listing = [...$named, 'description' => 'required|string|max:20000', 'image_url' => $image,
             'published' => $published, 'featured' => 'required|boolean'];
-        $gallery = ['image_url' => array_merge(['required'], array_slice($image, 1)),
+        $gallery = ['display_order' => 'sometimes|integer|min:0|max:10000', 'image_url' => array_merge(['required'], array_slice($image, 1)),
             'alt_text' => 'required|string|max:200'];
 
         return match ($resource) {

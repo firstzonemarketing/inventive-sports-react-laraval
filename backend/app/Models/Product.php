@@ -16,6 +16,6 @@ class Product extends Record
 
     public function images()
     {
-        return $this->hasMany(ProductImage::class)->orderBy('id');
+        return $this->hasMany(ProductImage::class)->orderBy('display_order')->orderBy('id');
     }
 }

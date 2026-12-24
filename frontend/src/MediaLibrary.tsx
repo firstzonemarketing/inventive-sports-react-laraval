@@ -1,4 +1,6 @@
-﻿import {useEffect, useState, type FormEvent} from 'react';
+import {Link} from 'react-router-dom';
+﻿import {useEffect, useRef, useState, type FormEvent} from 'react';
+import {flushSync} from 'react-dom';
 import {useQuery, useQueryClient} from '@tanstack/react-query';
 import {api, asset, message} from './api';
 
@@ -59,6 +61,24 @@ export default function MediaLibrary() {
     }
   }
 
+  const fileInput = useRef<HTMLInputElement>(null);
+
+  function startUpload() {
+    // Mount the upload input before opening the picker within this click.
+    flushSync(() => {
+      setSelected(undefined);
+      setFile(undefined);
+      setNotice('');
+      setError('');
+    });
+    const input = fileInput.current;
+    if (!input) return;
+    input.value = '';
+    input.scrollIntoView({block: 'center'});
+    input.focus();
+    input.click();
+  }
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
@@ -85,7 +105,7 @@ export default function MediaLibrary() {
     <div className="admin-toolbar">
       <input aria-label="Search by filename" placeholder="Search by filename" value={search}
         onChange={event => { setSearch(event.target.value); setPage(1); }}/>
-      <button className="button" onClick={() => { setSelected(undefined); setFile(undefined); }}>New upload</button>
+      <button className="button" type="button" disabled={busy} onClick={startUpload}>New upload</button>
     </div>
     {notice && <p role="status">{notice}</p>}
     {(error || list.isError || details.isError) && <p className="error" role="alert">{error || message(list.error || details.error)}</p>}
@@ -94,7 +114,9 @@ export default function MediaLibrary() {
       <thead><tr><th>Filename</th><th>Type</th><th>Size</th><th>Actions</th></tr></thead>
       <tbody>{list.data?.data.map(item => <tr key={item.id}>
         <td>{item.filename}</td><td>{item.mime_type}</td><td>{(item.size / 1024).toLocaleString(undefined, {maximumFractionDigits: 1})} KB</td>
-        <td><button className="mini" onClick={() => { setSelected(item.id); setFile(undefined); }}>View / edit</button></td>
+        <td><button className="mini" onClick={() => { setSelected(item.id); setFile(undefined); }}>View / edit</button>{' '}
+          <Link className="mini" to="/admin/manage/gallery" state={{galleryMedia:item}}>Add to Gallery</Link>
+        </td>
       </tr>)}</tbody>
     </table></div>
     <div className="pager">
@@ -122,7 +144,7 @@ export default function MediaLibrary() {
         </li>)}</ul>}
       </>}
       <form key={selected} onSubmit={submit}>
-        <label>{row ? 'Replacement file' : 'Image or MP4'} <input type="file" required accept={fileTypes}
+        <label>{row ? 'Replacement file' : 'Image or MP4'} <input ref={fileInput} type="file" required accept={fileTypes}
           onChange={event => setFile(event.target.files?.[0])}/></label>
         <button className="button" disabled={busy || !file}>{row ? 'Replace file' : 'Upload file'}</button>
       </form>

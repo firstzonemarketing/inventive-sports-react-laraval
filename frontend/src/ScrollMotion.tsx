@@ -1,3 +1,4 @@
+import {useWording} from './SiteLayout';
 import {useEffect, useRef, useState, type ReactNode} from 'react';
 import {motion, useReducedMotion, useScroll} from 'framer-motion';
 import {gsap} from 'gsap';
@@ -79,6 +80,8 @@ export function Scene({children, className = '', revision}: {children: ReactNode
 const positions = new Map<string, number>();
 
 export function ScrollChrome() {
+  const wording = useWording("ScrollMotion_ScrollChrome");
+
   const {scrollY, scrollYProgress} = useScroll();
   const [showTop, setShowTop] = useState(false);
   const reduce = useReducedMotion();
@@ -113,7 +116,7 @@ export function ScrollChrome() {
 
   return <>
     <motion.div className="scroll-progress" aria-hidden="true" style={{scaleX: scrollYProgress}}/>
-    {showTop && <button type="button" className="back-to-top icon-btn" aria-label="Back to top"
+    {showTop && <button type="button" className="back-to-top icon-btn" aria-label={wording("back_to_top")}
       onClick={() => window.scrollTo({top: 0, behavior: reduce ? 'instant' : 'smooth'})}><ArrowUp size={21}/></button>}
   </>;
 }

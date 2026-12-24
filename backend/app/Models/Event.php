@@ -26,7 +26,7 @@ class Event extends Record
 
     public function images()
     {
-        return $this->hasMany(EventImage::class)->orderBy('id');
+        return $this->hasMany(EventImage::class)->orderBy('display_order')->orderBy('id');
     }
 
     public function registrations()

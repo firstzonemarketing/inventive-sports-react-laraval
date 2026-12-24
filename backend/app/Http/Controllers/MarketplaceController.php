@@ -26,7 +26,7 @@ class MarketplaceController
         return $this->out(DB::table($table)->select('id', 'name', 'slug')
             ->whereExists(fn ($query) => $query->selectRaw('1')->from($records)
                 ->whereColumn("$records.category_id", "$table.id")->where("$records.published", true))
-            ->orderBy('name')->get());
+            ->orderBy('display_order')->orderBy('name')->get());
     }
 
     private function search(Builder $query, array $filters): Builder
@@ -55,7 +55,7 @@ class MarketplaceController
         $filters = $request->validate([
             'search' => 'nullable|string|max:100', 'category' => 'nullable|string|max:150',
             'featured' => 'boolean', 'min' => 'nullable|numeric|min:0', 'max' => 'nullable|numeric|min:0',
-            'sort' => 'nullable|in:newest,price-asc,price-desc,name', 'page' => 'integer|min:1',
+            'sort' => 'nullable|in:recommended,newest,price-asc,price-desc,name', 'page' => 'integer|min:1',
             'per_page' => 'integer|min:1|max:24',
         ]);
         $query = $this->search(Product::with('category'), $filters);
@@ -64,11 +64,12 @@ class MarketplaceController
                 $query->where('price', $operator, $filters[$filter]);
             }
         }
-        match ($filters['sort'] ?? 'newest') {
+        match ($filters['sort'] ?? 'recommended') {
             'price-asc' => $query->orderBy('price'),
             'price-desc' => $query->orderByDesc('price'),
             'name' => $query->orderBy('name'),
-            default => $query->orderByDesc('id'),
+            'newest' => $query->orderByDesc('id'),
+            default => $query->orderBy('display_order')->orderByDesc('id'),
         };
 
         return $this->page($query->orderBy('id'), $filters);
@@ -79,7 +80,7 @@ class MarketplaceController
         $product = Product::with(['category', 'images'])->where('published', true)
             ->where('slug', $slug)->firstOrFail();
         $product->setRelation('related', Product::where('published', true)
-            ->where('category_id', $product->category_id)->whereKeyNot($product->id)->latest('id')->limit(3)->get());
+            ->where('category_id', $product->category_id)->whereKeyNot($product->id)->orderBy('display_order')->latest('id')->limit(3)->get());
         return $this->out($product);
     }
 
@@ -90,7 +91,7 @@ class MarketplaceController
             'featured' => 'boolean', 'period' => 'nullable|in:upcoming,past', 'page' => 'integer|min:1',
             'per_page' => 'integer|min:1|max:24',
         ]);
-        $query = $this->search(Event::with('category'), $filters);
+        $query = $this->search(Event::with('category'), $filters)->orderBy('display_order');
         if (($filters['period'] ?? 'upcoming') === 'past') {
             $query->with('images')->where('ends_at', '<=', now())->orderByDesc('starts_at');
         } else {

@@ -1,3 +1,4 @@
+import {useWording, useDestination} from './SiteLayout';
 import {useEffect} from 'react';
 import {Link, useLocation} from 'react-router-dom';
 import {isPreview} from './api';
@@ -62,7 +63,10 @@ export function PageMetadata({copy, logo, favicon, appleTouchIcon, shopEnabled, 
 }
 
 export function Breadcrumbs({title, parent}: {title: string; parent?: {title: string; href: string}}) {
-  return <nav className="breadcrumbs" aria-label="Breadcrumb">
-    <ol><li><Link to="/">Home</Link></li>{parent && <li><Link to={parent.href}>{parent.title}</Link></li>}<li aria-current="page">{title}</li></ol>
+  const destination = useDestination();
+  const wording = useWording("PageMetadata_Breadcrumbs");
+
+  return <nav className="breadcrumbs" aria-label={wording("breadcrumb")}>
+    <ol><li><Link to={destination("Breadcrumbs_home")}>{wording("home")}</Link></li>{parent && <li><Link to={parent.href}>{parent.title}</Link></li>}<li aria-current="page">{title}</li></ol>
   </nav>;
 }

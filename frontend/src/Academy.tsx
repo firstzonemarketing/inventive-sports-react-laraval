@@ -1,3 +1,4 @@
+import {useWording, SiteLayout, useDestination} from './SiteLayout';
 import {useEffect, useRef, useState, type ReactNode} from 'react';
 import {Link} from 'react-router-dom';
 import {useQuery} from '@tanstack/react-query';
@@ -61,15 +62,17 @@ function Photo({row, portrait = false, parallax = false}: {row: AboutRecord; por
 }
 
 function Purpose({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_Purpose");
+
   return <section className="about-purpose about-chapter">
     <div className="about-shell">
-      <Breadcrumbs title="About"/>
-      <Title primary label="About Us / Our Purpose" lines={['Driven by Purpose.', 'Built for the Future.']} lastRed/>
+      <Breadcrumbs title={wording("about")}/>
+      <Title primary label={wording("about_us_our_purpose")} lines={[wording("driven_by_purpose"), wording("built_for_the_future")]} lastRed/>
       <div className="purpose-columns" data-about-progress>
         {rows.map((row, index) => <article key={row.id} data-reveal={index % 2 ? 'right' : 'left'}>
           <span className="purpose-number" aria-hidden="true">{number(index)}</span>
           <h2>{row.title}</h2>
-          <p className="purpose-statement">{row.kind === 'vision' ? 'Discover Your Strengths.' : 'Build Skills for Life.'}</p>
+          <p className="purpose-statement">{row.kind === 'vision' ? wording("discover_your_strengths") : wording("build_skills_for_life")}</p>
           {row.subtitle && row.subtitle.toLowerCase() !== 'build ability and character' && <p className="purpose-subtitle">{row.subtitle}</p>}
           <Copy value={row.body} split/>
         </article>)}
@@ -79,13 +82,15 @@ function Purpose({rows}: {rows: AboutRecord[]}) {
 }
 
 function WhoWeAre({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_WhoWeAre");
+
   return <section className="about-chapter about-introduction">
-    <span className="about-outline" aria-hidden="true">Inventive</span>
+    <span className="about-outline" aria-hidden="true">{wording("inventive")}</span>
     <div className="about-shell about-intro-grid">
       <div className="about-intro-photos">{rows.filter(row => row.image_url).map(row => <Photo key={row.id} row={row} parallax/>)}</div>
       <div>
-        <Title label="Who We Are" lines={['More Than an Academy.', 'A Foundation for Life.']} lastRed/>
-        <ul className="about-keywords">{['Sports', 'Creativity', 'Character'].map((word, index) =>
+        <Title label={wording("who_we_are")} lines={[wording("more_than_an_academy"), wording("a_foundation_for_life")]} lastRed/>
+        <ul className="about-keywords">{[wording("sports"), wording("creativity"), wording("character")].map((word, index) =>
           <li key={word} data-reveal="right" data-reveal-delay={index * .11}>
             {word}. <ArrowRight aria-hidden="true" size={20}/>
           </li>)}</ul>
@@ -99,13 +104,16 @@ function WhoWeAre({rows}: {rows: AboutRecord[]}) {
   </section>;
 }
 
-const foundationTitles: Record<string, string> = {
-  'A broad foundation': 'The Foundation',
-  'Training across disciplines': 'The Multidisciplinary Approach',
-};
+
 
 function Foundation({rows}: {rows: AboutRecord[]}) {
-  return <Section className="about-foundation" label="Our Foundation and Journey" lines={['One Vision.', 'Many Possibilities.']} lastRed>
+  const wording = useWording("Academy_Foundation");
+  const foundationTitles: Record<string, string> = {
+  'A broad foundation': wording("the_foundation"),
+  'Training across disciplines': wording("the_multidisciplinary_approach"),
+};
+
+  return <Section className="about-foundation" label={wording("our_foundation_and_journey")} lines={[wording("one_vision"), wording("many_possibilities")]} lastRed>
     <ol className="foundation-track" data-about-progress>
       {rows.map((row, index) => <li key={row.id}>
         <div className="about-stage-marker"><span aria-hidden="true">{number(index)}</span>
@@ -121,12 +129,7 @@ function Foundation({rows}: {rows: AboutRecord[]}) {
   </Section>;
 }
 
-const philosophyWords: Record<string, [string, string]> = {
-  'Strength and coordination': ['Strength', 'Strength and physical coordination.'],
-  'Focus and strategy': ['Strategy', 'Focus and strategic thinking.'],
-  'Creativity and expression': ['Creativity', 'Creative expression and imagination.'],
-  'Leadership and resilience': ['Leadership', 'Responsibility and resilience.'],
-};
+
 
 function SpeedArrow() {
   return <svg className="philosophy-arrow" aria-hidden="true" viewBox="0 0 160 42" fill="none">
@@ -136,6 +139,14 @@ function SpeedArrow() {
 }
 
 function Philosophy({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_Philosophy");
+  const philosophyWords: Record<string, [string, string]> = {
+  'Strength and coordination': [wording("strength"), wording("strength_and_physical_coordination_")],
+  'Focus and strategy': [wording("strategy"), wording("focus_and_strategic_thinking_")],
+  'Creativity and expression': [wording("creativity"), wording("creative_expression_and_imagination_")],
+  'Leadership and resilience': [wording("leadership"), wording("responsibility_and_resilience_")],
+};
+
   const root = useRef<HTMLOListElement>(null);
   useEffect(() => {
     const media = gsap.matchMedia();
@@ -163,7 +174,7 @@ function Philosophy({rows}: {rows: AboutRecord[]}) {
     return () => media.revert();
   }, [rows]);
 
-  return <Section className="about-philosophy" lines={['Multidisciplinary Training Philosophy']}>
+  return <Section className="about-philosophy" lines={[wording("multidisciplinary_training_philosophy")]}>
     <ol className="philosophy-track" ref={root}>
       {rows.map((row, index) => {
         const [title, summary] = philosophyWords[row.title] || [row.title, ''];
@@ -182,8 +193,10 @@ function Philosophy({rows}: {rows: AboutRecord[]}) {
 }
 
 function Values({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_Values");
+
   const [open, setOpen] = useState<number | null>(rows[0]?.id ?? null);
-  return <Section className="about-values" label="Our Core Values" lines={['Values That Build Character.']}>
+  return <Section className="about-values" label={wording("our_core_values")} lines={[wording("values_that_build_character")]}>
     <div className="value-panels">
       {rows.map((row, index) => {
         const active = open === row.id;
@@ -204,6 +217,8 @@ function Values({rows}: {rows: AboutRecord[]}) {
 }
 
 function LeadershipProfile({profile}: {profile: AboutRecord}) {
+  const wording = useWording("Academy_LeadershipProfile");
+
   const [expanded, setExpanded] = useState(false);
   const preview = profile.body?.match(/^.{1,58}(?=\s)/)?.[0];
   return <article className="leadership-profile" data-reveal="up">
@@ -215,11 +230,13 @@ function LeadershipProfile({profile}: {profile: AboutRecord}) {
     </div>
     <button type="button" className="about-text-button" aria-expanded={expanded} aria-controls={'profile-' + profile.id}
       aria-label={(expanded ? 'Close profile for ' : 'Read profile for ') + profile.title}
-      onClick={() => setExpanded(!expanded)}>{expanded ? 'Close Profile' : 'Read Profile'} <ArrowUpRight size={17}/></button></>}
+      onClick={() => setExpanded(!expanded)}>{expanded ? wording("close_profile") : wording("read_profile")} <ArrowUpRight size={17}/></button></>}
   </article>;
 }
 
 function Coaches({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_Coaches");
+
   const rail = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState({progress: 0, start: true, end: false});
   useEffect(() => {
@@ -245,27 +262,29 @@ function Coaches({rows}: {rows: AboutRecord[]}) {
     track.scrollBy({left: offset * direction, behavior: reduced ? 'instant' : 'smooth'});
   }
 
-  return <Section className="about-coaches" label="The People Who Develop Talent" lines={['Experts Who Inspire.']}>
-    <div className="coach-roster" ref={rail} role="region" aria-label="Coaching team" tabIndex={0}>
+  return <Section className="about-coaches" label={wording("the_people_who_develop_talent")} lines={[wording("experts_who_inspire")]}>
+    <div className="coach-roster" ref={rail} role="region" aria-label={wording("coaching_team")} tabIndex={0}>
       {rows.map((coach, index) => <article className="roster-profile" key={coach.id} data-reveal="up" data-reveal-delay={(index % 4) * .07}>
         <span className="roster-number" aria-hidden="true">{number(index)}</span>
         <Photo row={coach} portrait/>
         <h3>{coach.title}</h3>
         {coach.subtitle && <p className="about-role">{coach.subtitle}</p>}
-        {coach.body && <details><summary>Coaching profile</summary><Copy value={coach.body}/></details>}
+        {coach.body && <details><summary>{wording("coaching_profile")}</summary><Copy value={coach.body}/></details>}
       </article>)}
     </div>
     <div className="roster-controls">
-      <div className="roster-progress" role="progressbar" aria-label="Coach roster scroll position" aria-valuemin={0} aria-valuemax={100}
+      <div className="roster-progress" role="progressbar" aria-label={wording("coach_roster_scroll_position")} aria-valuemin={0} aria-valuemax={100}
         aria-valuenow={Math.round(position.progress * 100)}><i style={{scale: Math.max(.08, position.progress) + ' 1'}}/></div>
-      <button type="button" className="icon-btn" aria-label="Previous coach" disabled={position.start} onClick={() => move(-1)}><ArrowLeft size={19}/></button>
-      <button type="button" className="icon-btn" aria-label="Next coach" disabled={position.end} onClick={() => move(1)}><ArrowRight size={19}/></button>
+      <button type="button" className="icon-btn" aria-label={wording("previous_coach")} disabled={position.start} onClick={() => move(-1)}><ArrowLeft size={19}/></button>
+      <button type="button" className="icon-btn" aria-label={wording("next_coach")} disabled={position.end} onClick={() => move(1)}><ArrowRight size={19}/></button>
     </div>
   </Section>;
 }
 
 function Facilities({rows, address}: {rows: AboutRecord[]; address: string}) {
-  return <Section className="about-facilities" label="Training Facilities" lines={['Where Potential Takes Shape.']}>
+  const wording = useWording("Academy_Facilities");
+
+  return <Section className="about-facilities" label={wording("training_facilities")} lines={[wording("where_potential_takes_shape")]}>
     <div className="facility-grid">
       {rows.map((row, index) => <article key={row.id} className={row.image_url ? 'facility-photo-tile' : 'facility-text-tile'}>
         <Photo row={row} parallax/>
@@ -283,6 +302,8 @@ function Facilities({rows, address}: {rows: AboutRecord[]; address: string}) {
 }
 
 function Development({rows}: {rows: AboutRecord[]}) {
+  const wording = useWording("Academy_Development");
+
   const root = useRef<HTMLOListElement>(null);
   const [active, setActive] = useState(0);
   useEffect(() => {
@@ -298,8 +319,8 @@ function Development({rows}: {rows: AboutRecord[]}) {
     return () => media.revert();
   }, [rows.length]);
 
-  return <Section className="about-development" label="The Student Journey" lines={['From First Steps.', 'To Greater Possibilities.']} lastRed>
-    <p className="eyebrow development-label">Proposed development model</p>
+  return <Section className="about-development" label={wording("the_student_journey")} lines={[wording("from_first_steps"), wording("to_greater_possibilities")]} lastRed>
+    <p className="eyebrow development-label">{wording("proposed_development_model")}</p>
     <ol className="development-track" data-about-progress ref={root}>
       {rows.map((row, index) => <li key={row.id} className={index === active ? 'is-current' : ''} data-reveal="up"
         data-reveal-delay={(index % 3) * .08}>
@@ -314,8 +335,10 @@ function Development({rows}: {rows: AboutRecord[]}) {
 }
 
 function Benefits({rows}: {rows: AboutRecord[]}) {
-  return <Section className="about-benefits" label="Why Choose Inventive Sports"
-    lines={['Explore More.', 'Develop Further.', 'Grow Stronger.']} lastRed>
+  const wording = useWording("Academy_Benefits");
+
+  return <Section className="about-benefits" label={wording("why_choose_inventive_sports")}
+    lines={[wording("explore_more"), wording("develop_further"), wording("grow_stronger")]} lastRed>
     <ul>{rows.map((row, index) => <li key={row.id} data-reveal="right" data-reveal-delay={(index % 3) * .11}>
       <ArrowRight aria-hidden="true"/><div><h3>{row.title}</h3>
         {row.subtitle && <p className="eyebrow">{row.subtitle}</p>}
@@ -325,19 +348,24 @@ function Benefits({rows}: {rows: AboutRecord[]}) {
 }
 
 function Closing({row}: {row: AboutRecord}) {
+  const destination = useDestination();
+  const wording = useWording("Academy_Closing");
+
   const isDefault = row.title.toLowerCase() === 'your journey to excellence starts here.';
-  return <Section className="about-closing" lines={isDefault ? ['Your Journey', 'Starts Here.'] : [row.title]} lastRed>
+  return <Section className="about-closing" lines={isDefault ? [wording("your_journey"), wording("starts_here")] : [row.title]} lastRed>
     {row.subtitle && <p className="eyebrow">{row.subtitle}</p>}
     <Copy value={row.body}/>
     <div className="actions">
-      <Link className="button" to="/book-demo">Book a Free Demo <ArrowUpRight size={18}/></Link>
-      <Link className="button outline" to="/sports/indoor">Explore Programmes <ArrowRight size={18}/></Link>
-      <Link className="button outline" to="/contact">Contact Us</Link>
+      <Link className="button" to={destination("Closing_book_demo")}>{wording("book_a_free_demo")}<ArrowUpRight size={18}/></Link>
+      <Link className="button outline" to={destination("Closing_sports_indoor")}>{wording("explore_programmes")}<ArrowRight size={18}/></Link>
+      <Link className="button outline" to={destination("Closing_contact")}>{wording("contact_us")}</Link>
     </div>
   </Section>;
 }
 
 export function AcademyAbout({address}: {address: string}) {
+  const wording = useWording("Academy_AcademyAbout");
+
   const query = useQuery({queryKey: ['about'], queryFn: () => get<AboutRecord[]>('/about')});
   const root = useRef<HTMLElement>(null);
   const rows = query.data || [];
@@ -373,15 +401,15 @@ export function AcademyAbout({address}: {address: string}) {
   }, [query.dataUpdatedAt]);
 
   return <main className="page about-editorial-page" ref={root}>
-    {query.isPending && <p className="about-shell" role="status">Loading academy information…</p>}
+    {query.isPending && <p className="about-shell" role="status">{wording("loading_academy_information")}</p>}
     {query.isError && <p className="about-shell error" role="alert">{message(query.error)}</p>}
-    <Scene revision={query.dataUpdatedAt}>
+    <Scene revision={query.dataUpdatedAt}><SiteLayout name="AcademyAbout">
       <Purpose rows={vision}/>
       {!!intro.length && <WhoWeAre rows={intro}/>}
       {!!timeline.length && <Foundation rows={timeline}/>}
       {!!philosophy.length && <Philosophy rows={philosophy}/>}
       {!!values.length && <Values rows={values}/>}
-      {!!leadership.length && <Section className="about-leadership" label="The People Behind the Vision" lines={['Leadership With Purpose.']}>
+      {!!leadership.length && <Section className="about-leadership" label={wording("the_people_behind_the_vision")} lines={[wording("leadership_with_purpose")]}>
         <div className="about-portrait-grid">{leadership.map(profile => <LeadershipProfile key={profile.id} profile={profile}/>)}</div>
       </Section>}
       {!!coaches.length && <Coaches rows={coaches}/>}
@@ -389,6 +417,6 @@ export function AcademyAbout({address}: {address: string}) {
       {!!journey.length && <Development rows={journey}/>}
       {!!why.length && <Benefits rows={why}/>}
       {cta && <Closing row={cta}/>}
-    </Scene>
+    </SiteLayout></Scene>
   </main>;
 }

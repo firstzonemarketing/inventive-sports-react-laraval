@@ -1,3 +1,4 @@
+import {useWording} from './SiteLayout';
 import {useEffect, useRef, useState} from 'react';
 import {motion, useReducedMotion} from 'framer-motion';
 import {Pause, Play, RotateCw, Volume2, VolumeX} from 'lucide-react';
@@ -67,6 +68,8 @@ function Court({slug,cues}:{slug:string;cues:string[]}){
 }
 
 function Rhythm({dance,cues}:{dance:boolean;cues:string[]}){
+  const wording = useWording("ProgrammeActivities_Rhythm");
+
   const [running,start]=useState(false);
   const [beat,set]=useState(0);
   const [sound,toggle]=useState(false);
@@ -109,9 +112,9 @@ function Rhythm({dance,cues}:{dance:boolean;cues:string[]}){
     {!dance&&<div className="pg-wave" aria-hidden>{Array.from({length:36},(_,i)=><i key={i} style={{height:(12+Math.abs(Math.sin(i*.36+beat))*70)+'%'}}/>)}</div>}
     <div className="pg-options">{Array.from({length:count},(_,i)=><button key={i} aria-pressed={beat===i} onClick={()=>tap(i)}>{i+1}</button>)}</div>
     <h3 key={beat}>{dance?cues[beat]:'Beat '+(beat+1)}</h3>
-    <div className="pg-options"><button onClick={()=>{origin.current=performance.now();start(!running);feedback('')}}>{running?<Pause/>:<Play/>}{running?'Pause':dance?'Play eight counts':'Start pulse'}</button>
-      {!dance&&<button aria-pressed={sound} onClick={()=>{if(!sound){audio.current??=new AudioContext();void audio.current.resume()}toggle(!sound)}}>{sound?<Volume2/>:<VolumeX/>} Sound {sound?'on':'off'}</button>}</div>
-    <p role="status">{dance?'Play the phrase or select a count to practise one movement.':message||cues[0]}</p>
+    <div className="pg-options"><button onClick={()=>{origin.current=performance.now();start(!running);feedback('')}}>{running?<Pause/>:<Play/>}{running?wording("pause"):dance?wording("play_eight_counts"):wording("start_pulse")}</button>
+      {!dance&&<button aria-pressed={sound} onClick={()=>{if(!sound){audio.current??=new AudioContext();void audio.current.resume()}toggle(!sound)}}>{sound?<Volume2/>:<VolumeX/>}{wording("sound")}{sound?wording("on"):wording("off")}</button>}</div>
+    <p role="status">{dance?wording("play_the_phrase_or_select_a_count_to_practise_on"):message||cues[0]}</p>
   </div>
 }
 

@@ -1,0 +1,766 @@
+{
+  "layouts": {
+    "AcademyAbout": [
+      "Purpose",
+      "Who we are",
+      "Foundation",
+      "Philosophy",
+      "Values",
+      "Leadership",
+      "Coaches",
+      "Facilities",
+      "Development",
+      "Benefits",
+      "Closing"
+    ],
+    "Home": [
+      "Hero",
+      "Achievements",
+      "Homepage story",
+      "Booking invitation"
+    ],
+    "CategoryPage": [
+      "Programmes",
+      "Booking invitation"
+    ],
+    "SportPage": [
+      "Image",
+      "Overview",
+      "Skills",
+      "Approach",
+      "Practice",
+      "Development",
+      "Age groups",
+      "Questions"
+    ],
+    "Schools": [
+      "Image",
+      "Sport",
+      "Arts",
+      "Planning"
+    ],
+    "Contact": [
+      "Phone",
+      "Email",
+      "Address",
+      "WhatsApp",
+      "Map",
+      "Questions"
+    ],
+    "Footer": [
+      "Brand",
+      "Explore",
+      "Programmes",
+      "Contact"
+    ],
+    "FooterBottom": [
+      "Copyright",
+      "Legal links",
+      "Credit"
+    ],
+    "ChessPage": [
+      "Hero",
+      "Overview",
+      "Skills",
+      "Journey",
+      "Levels",
+      "Puzzle",
+      "Coaching",
+      "Beyond",
+      "Gallery",
+      "Questions",
+      "Demo"
+    ],
+    "HomepageStory": [
+      "Welcome",
+      "Journey",
+      "Experience",
+      "Families",
+      "Training roadmap",
+      "Beyond the game",
+      "Parent reviews",
+      "Community reviews"
+    ],
+    "ProgrammePage": [
+      "Hero",
+      "Overview",
+      "Skills",
+      "Journey",
+      "Activity",
+      "Session",
+      "Benefits",
+      "Gallery",
+      "Questions",
+      "Booking",
+      "Related"
+    ],
+    "Privacy": [
+      "Information",
+      "Access"
+    ],
+    "Terms": [
+      "Programmes",
+      "Product enquiries"
+    ],
+    "SportPageColumns": [
+      "Information",
+      "Enquiry form"
+    ],
+    "SchoolsColumns": [
+      "Information",
+      "Enquiry form"
+    ],
+    "ContactColumns": [
+      "Information",
+      "Enquiry form"
+    ],
+    "GalleryPage": [
+      "Media",
+      "Instagram"
+    ],
+    "DemoPage": [
+      "Enquiry form"
+    ],
+    "EventsPage": [
+      "Heading",
+      "Upcoming events",
+      "Event history"
+    ],
+    "Listings": [
+      "Cart link",
+      "Filters",
+      "Products",
+      "Empty results",
+      "Pagination"
+    ],
+    "ListingDetail": [
+      "Back link",
+      "Errors",
+      "Details"
+    ],
+    "Cart": [
+      "Continue shopping",
+      "Cart contents"
+    ]
+  },
+  "defaults": {
+    "Academy_Purpose": {
+      "about": "About",
+      "about_us_our_purpose": "About Us / Our Purpose",
+      "driven_by_purpose": "Driven by Purpose.",
+      "built_for_the_future": "Built for the Future.",
+      "discover_your_strengths": "Discover Your Strengths.",
+      "build_skills_for_life": "Build Skills for Life."
+    },
+    "Academy_WhoWeAre": {
+      "inventive": "Inventive",
+      "who_we_are": "Who We Are",
+      "more_than_an_academy": "More Than an Academy.",
+      "a_foundation_for_life": "A Foundation for Life.",
+      "sports": "Sports",
+      "creativity": "Creativity",
+      "character": "Character"
+    },
+    "Academy_Foundation": {
+      "our_foundation_and_journey": "Our Foundation and Journey",
+      "one_vision": "One Vision.",
+      "many_possibilities": "Many Possibilities.",
+      "the_foundation": "The Foundation",
+      "the_multidisciplinary_approach": "The Multidisciplinary Approach"
+    },
+    "Academy_Philosophy": {
+      "multidisciplinary_training_philosophy": "Multidisciplinary Training Philosophy",
+      "strength": "Strength",
+      "strength_and_physical_coordination_": "Strength and physical coordination.",
+      "strategy": "Strategy",
+      "focus_and_strategic_thinking_": "Focus and strategic thinking.",
+      "creativity": "Creativity",
+      "creative_expression_and_imagination_": "Creative expression and imagination.",
+      "leadership": "Leadership",
+      "responsibility_and_resilience_": "Responsibility and resilience."
+    },
+    "Academy_Values": {
+      "our_core_values": "Our Core Values",
+      "values_that_build_character": "Values That Build Character."
+    },
+    "Academy_LeadershipProfile": {
+      "close_profile": "Close Profile",
+      "read_profile": "Read Profile"
+    },
+    "Academy_Coaches": {
+      "the_people_who_develop_talent": "The People Who Develop Talent",
+      "experts_who_inspire": "Experts Who Inspire.",
+      "coaching_team": "Coaching team",
+      "coaching_profile": "Coaching profile",
+      "coach_roster_scroll_position": "Coach roster scroll position",
+      "previous_coach": "Previous coach",
+      "next_coach": "Next coach"
+    },
+    "Academy_Facilities": {
+      "training_facilities": "Training Facilities",
+      "where_potential_takes_shape": "Where Potential Takes Shape."
+    },
+    "Academy_Development": {
+      "the_student_journey": "The Student Journey",
+      "from_first_steps": "From First Steps.",
+      "to_greater_possibilities": "To Greater Possibilities.",
+      "proposed_development_model": "Proposed development model"
+    },
+    "Academy_Benefits": {
+      "why_choose_inventive_sports": "Why Choose Inventive Sports",
+      "explore_more": "Explore More.",
+      "develop_further": "Develop Further.",
+      "grow_stronger": "Grow Stronger."
+    },
+    "Academy_Closing": {
+      "your_journey": "Your Journey",
+      "starts_here": "Starts Here.",
+      "book_a_free_demo": "Book a Free Demo ",
+      "explore_programmes": "Explore Programmes ",
+      "contact_us": "Contact Us"
+    },
+    "Academy_AcademyAbout": {
+      "loading_academy_information": "Loading academy information…",
+      "the_people_behind_the_vision": "The People Behind the Vision",
+      "leadership_with_purpose": "Leadership With Purpose."
+    },
+    "Achievements_AcademyAchievements": {
+      "academy_achievements": "Academy Achievements",
+      "trusted_partners": "Trusted Partners",
+      "resume_logo_scroll": "Resume logo scroll",
+      "pause_logo_scroll": "Pause logo scroll"
+    },
+    "App_Brand": {
+      "inventive_sports_home": "Inventive Sports home",
+      "inventive_sports": "Inventive Sports"
+    },
+    "App_Navbar": {
+      "close_navigation": "Close navigation",
+      "open_navigation": "Open navigation",
+      "main_navigation": "Main navigation",
+      "explore": "Explore ",
+      "book_a_demo": "Book a Demo "
+    },
+    "App_EnquiryForm": {
+      "take_the_first_step": "TAKE THE FIRST STEP",
+      "let_s_connect": "LET’S CONNECT",
+      "book_a_free_demo": "Book a Free Demo",
+      "school_enquiry": "School Enquiry",
+      "send_an_enquiry": "Send an Enquiry",
+      "find_the_right_programme_for_you": "Find the right programme for you.",
+      "tell_us_how_we_can_help": "Tell us how we can help.",
+      "full_name": "Full name",
+      "your_name": "Your name",
+      "school_name": "School name",
+      "school_institution": "School / institution",
+      "contact_number": "Contact number",
+      "email_id": "Email ID",
+      "you_example_com": "you@example.com",
+      "sports_programme": "Sports / programme",
+      "choose_your_programme": "Choose your programme",
+      "loading_programmes": "Loading programmes…",
+      "programmes_unavailable": "Programmes unavailable",
+      "partnership_focus": "Partnership focus",
+      "enquiry_type": "Enquiry type",
+      "select_an_option": "Select an option",
+      "year_groups": "Year groups",
+      "estimated_participants": "Estimated participants",
+      "goals_facilities_and_preferred_schedule": "Goals, facilities and preferred schedule",
+      "message": "Message",
+      "i_agree_to_be_contacted_about_my_request_and_hav": "I agree to be contacted about my request and have read the ",
+      "privacy_notice": "privacy notice",
+      "submitting": "Submitting…",
+      "book_my_demo": "Book My Demo",
+      "send_enquiry": "Send Enquiry",
+      "submissions_require_the_connected_website": "Submissions require the connected website.",
+      "sports_and_physical_education": "Sports and physical education",
+      "performing_arts": "Performing arts",
+      "mixed_programme": "Mixed programme",
+      "programme_enquiry": "Programme enquiry",
+      "school_partnership": "School partnership",
+      "recruitment": "Recruitment",
+      "general_enquiry": "General enquiry"
+    },
+    "App_Hero": {
+      "pause_background_video": "Pause background video",
+      "play_background_video": "Play background video",
+      "scroll_to_explore": "Scroll to explore ",
+      "scene_Football": "Football",
+      "scene_Skating": "Skating",
+      "scene_Basketball": "Basketball",
+      "scene_Chess": "Chess",
+      "scene_Swimming": "Swimming",
+      "scene_Cricket": "Cricket"
+    },
+    "App_CTA": {
+      "your_next_move": "YOUR NEXT MOVE",
+      "ready_to_get_in_the_game": "Ready to get in the game?",
+      "book_a_free_demo": "Book a Free Demo "
+    },
+    "App_Gallery": {
+      "play_video": " Play video",
+      "loading_gallery_media": "Loading gallery media?",
+      "no_published_media_in_this_category": "No published media in this category.",
+      "close": "Close",
+      "previous_media": "Previous media",
+      "next_media": "Next media",
+      "filter_All": "All",
+      "filter_Indoor_Games": "Indoor Games",
+      "filter_Outdoor_Games": "Outdoor Games",
+      "filter_Performing_Arts": "Performing Arts",
+      "filter_Training_Sessions": "Training Sessions",
+      "filter_Tournaments": "Tournaments",
+      "filter_School_Activities": "School Activities",
+      "filter_Academy_Events": "Academy Events",
+      "filter_Student_Achievements": "Student Achievements",
+      "filter_Events": "Events"
+    },
+    "App_Home": {
+      "start_your_journey": "Start Your Journey",
+      "book_a_free_demo": "Book a Free Demo "
+    },
+    "App_CategoryPage": {
+      "programme_not_found": "Programme not found",
+      "loading_programmes": "Loading programmes?",
+      "sports": "SPORTS",
+      "return_home": "Return home",
+      "our_programmes": "OUR PROGRAMMES"
+    },
+    "App_SportPage": {
+      "loading": "Loading…",
+      "programme_not_found": "Programme not found",
+      "sports": "SPORTS",
+      "return_home": "Return home",
+      "train_perform_excel": "TRAIN · PERFORM · EXCEL",
+      "programme_overview": "Programme overview",
+      "skills_and_training_objectives": "Skills and training objectives",
+      "coaching_approach": "Coaching approach",
+      "practice_example": "Practice example",
+      "what_students_develop": "What students develop",
+      "age_groups": "Age groups: ",
+      "faqs": " FAQs"
+    },
+    "App_Schools": {
+      "school_programmes": "School Programmes",
+      "education_partnerships": "EDUCATION PARTNERSHIPS",
+      "students_displaying_artwork_during_an_academy_ac": "Students displaying artwork during an academy activity",
+      "sports_and_physical_education": "Sports and physical education",
+      "performing_arts_and_participation": "Performing arts and participation",
+      "plan_a_partnership_for_your_school": "Plan a partnership for your school"
+    },
+    "App_Contact": {
+      "contact": "Contact",
+      "get_in_touch": "GET IN TOUCH",
+      "whatsapp_the_academy": "WhatsApp the academy ",
+      "academy_location": "Academy location",
+      "which_enquiry_should_i_use": "Which enquiry should I use?",
+      "how_do_i_ask_about_a_programme": "How do I ask about a programme?",
+      "choose_programme_enquiry_in_the_form_or_request": "Choose Programme enquiry in the form or request a demo from a programme page.",
+      "how_can_my_school_get_in_touch": "How can my school get in touch?",
+      "the_school_programmes_page_has_a_dedicated_partn": "The School Programmes page has a dedicated partnership form.",
+      "where_do_recruitment_enquiries_go": "Where do recruitment enquiries go?",
+      "school_partnership_enquiries": "School partnership enquiries "
+    },
+    "App_Footer": {
+      "sports_arts_and_a_lifelong_love_of_learning": "Sports, arts and a lifelong love of learning.",
+      "explore": "Explore",
+      "programmes": "Programmes",
+      "contact": "Contact",
+      "follow_us_on_instagram": "Follow us on Instagram",
+      "follow_us_on_instagram_2": " Follow us on Instagram",
+      "facebook": "Facebook",
+      "inventive_sports": " Inventive Sports.",
+      "designed_developed_by_first_zone_marketing": "Designed & Developed by First Zone Marketing"
+    },
+    "App_Legal": {
+      "privacy_policy": "Privacy Policy",
+      "terms_and_conditions": "Terms and Conditions",
+      "website_information": "WEBSITE INFORMATION",
+      "information_you_provide": "Information you provide",
+      "we_collect_the_contact_details_programme_interes": "We collect the contact details, programme interests and messages you submit through enquiries, demo requests and event registration. We use them to respond and arrange the service you asked about.",
+      "access_and_corrections": "Access and corrections",
+      "use_the_academy_contact_below_to_ask_about_infor": "Use the academy contact below to ask about information you have sent or to request a correction or deletion. Please avoid sending sensitive personal information through general enquiry forms.",
+      "programme_and_event_availability": "Programme and event availability",
+      "enquiries_and_demo_requests_are_subject_to_confi": "Enquiries and demo requests are subject to confirmation by the academy. Confirm schedules, venue, fees and required equipment before attending.",
+      "product_enquiries": "Product enquiries",
+      "a_product_enquiry_is_a_request_for_the_academy_t": "A product enquiry is a request for the academy to contact you about availability and order arrangements. The academy can confirm applicable collection, delivery or return terms.",
+      "questions": "Questions? "
+    },
+    "App_GalleryPage": {
+      "academy_gallery": "Academy Gallery",
+      "photographs_and_video": "PHOTOGRAPHS AND VIDEO",
+      "follow_us_on_instagram": " Follow us on Instagram"
+    },
+    "App_DemoPage": {
+      "book_a_free_demo": "Book a Free Demo",
+      "introductory_sessions": "INTRODUCTORY SESSIONS"
+    },
+    "App_App": {
+      "skip_to_content": "Skip to content",
+      "page_not_found": "Page not found",
+      "return_home": "Return home"
+    },
+    "ChessPage_Journey": {
+      "discover": "Discover",
+      "meet_the_pieces_explore_the_board_and_learn_the": "Meet the pieces, explore the board and learn the rules.",
+      "learn": "Learn",
+      "control_the_centre_develop_pieces_and_recognise": "Control the centre, develop pieces and recognise simple tactics.",
+      "practice": "Practice",
+      "solve_puzzles_and_try_your_ideas_in_practice_mat": "Solve puzzles and try your ideas in practice matches.",
+      "strategise": "Strategise",
+      "read_the_position_and_plan_around_your_opponent": "Read the position and plan around your opponent’s best reply.",
+      "excel": "Excel",
+      "apply_what_you_ve_learned_and_explain_your_choic": "Apply what you’ve learned and explain your choices with confidence."
+    },
+    "ChessPage_MatePuzzle": {
+      "white_to_move_mate_in_one": "White to move · Mate in one",
+      "find_the": "Find the",
+      "winning": "winning ",
+      "move": "move.",
+      "select_the_white_queen_on_g6_then_choose_a_highl": "Select the white queen on g6, then choose a highlighted square. Can you put the black king in check with no escape?",
+      "qg7_checkmate_your_king_protects_the_queen_and_t": "Qg7# — Checkmate! Your king protects the queen, and the queen covers both escape squares.",
+      "try_again_the_queen_needs_to_cover_g8_and_h7_whi": "Try again. The queen needs to cover g8 and h7 while staying protected by the white king.",
+      "choose_a_marked_square_to_move_the_queen": "Choose a marked square to move the queen.",
+      "hint_look_for_a_square_your_king_protects": "Hint: Look for a square your king protects.",
+      "reset_puzzle": " Reset puzzle",
+      "chess_puzzle": "Chess puzzle"
+    },
+    "ChessPage_Gallery": {
+      "chess_gallery": "Chess gallery",
+      "at_the": "At the ",
+      "academy": "academy.",
+      "close_preview": "Close preview"
+    },
+    "ChessPage_Questions": {
+      "faqs": "FAQs",
+      "before": "Before",
+      "you": "you ",
+      "play": "play."
+    },
+    "ChessPage_ChessPage": {
+      "beginner": "Beginner",
+      "rules_and_piece_movements": "Rules and piece movements",
+      "basic_checkmate_patterns": "Basic checkmate patterns",
+      "first_steps_in_strategy": "First steps in strategy",
+      "intermediate": "Intermediate",
+      "opening_principles": "Opening principles",
+      "tactical_combinations": "Tactical combinations",
+      "positional_understanding": "Positional understanding",
+      "advanced": "Advanced",
+      "in_depth_game_analysis": "In-depth game analysis",
+      "endgame_strategies": "Endgame strategies",
+      "competitive_game_preparation": "Competitive game preparation",
+      "strategic_thinking": "Strategic Thinking",
+      "build_a_plan_around_a_weak_square_and_bring_your": "Build a plan around a weak square and bring your pieces together.",
+      "concentration_and_focus": "Concentration and Focus",
+      "scan_the_whole_board_after_every_move_even_when": "Scan the whole board after every move, even when your plan looks certain.",
+      "logical_problem_solving": "Logical Problem-Solving",
+      "break_down_a_puzzle_by_testing_checks_captures_a": "Break down a puzzle by testing checks, captures and threats.",
+      "decision_making": "Decision-Making",
+      "compare_two_possible_moves_and_explain_why_one_w": "Compare two possible moves and explain why one works better.",
+      "tactical_awareness": "Tactical Awareness",
+      "spot_a_fork_pin_or_discovered_attack_before_the": "Spot a fork, pin or discovered attack before the opportunity passes.",
+      "patience_and_discipline": "Patience and Discipline",
+      "pause_before_a_tempting_capture_and_look_for_the": "Pause before a tempting capture and look for the reply.",
+      "chess": "Chess",
+      "indoor_sports_chess": "Indoor sports / Chess",
+      "book_a_free_demo": "Book a Free Demo ",
+      "explore_the_programme": "Explore the Programme",
+      "a_player_moving_a_chess_piece": "A player moving a chess piece",
+      "programme_overview": "Programme overview",
+      "every_move_builds_a": "Every Move Builds a ",
+      "better_mind": "Better Mind.",
+      "on_the_board": "On the board",
+      "skills_you_will": "Skills you will ",
+      "develop": "develop.",
+      "from_rules_to_strategy": "From rules to strategy",
+      "the_learning": "The learning ",
+      "journey": "journey.",
+      "training_levels": "Training levels",
+      "find_your": "Find your ",
+      "starting_point": "starting point.",
+      "use_this_guide_to_discuss_your_goals_with_the_co": "Use this guide to discuss your goals with the coach. Please confirm available levels and groups with the academy.",
+      "our_coaching_approach": "Our coaching approach",
+      "play_review": "Play. Review. ",
+      "repeat": "Repeat.",
+      "coach_demonstrating_a_chess_position": "Coach demonstrating a chess position",
+      "guided_learning_at_the_board": "Guided learning at the board",
+      "individual_feedback_and_game_analysis": "Individual feedback and game analysis",
+      "beyond_the_chessboard": "Beyond the chessboard",
+      "can_beginners_join_the_chess_programme": "Can beginners join the chess programme?",
+      "what_age_groups_can_participate": "What age groups can participate?",
+      "is_previous_chess_experience_required": "Is previous chess experience required?",
+      "the_programme_starts_with_how_the_pieces_move_te": "The programme starts with how the pieces move. Tell the coach what you already know and confirm entry requirements before joining.",
+      "how_are_training_sessions_conducted": "How are training sessions conducted?",
+      "how_can_i_book_a_free_demo": "How can I book a free demo?",
+      "complete_the_form_below_with_chess_selected_and": "Complete the form below with Chess selected and submit your request. Keep your booking reference for follow-up.",
+      "where_is_the_academy_located": "Where is the academy located?",
+      "chess_free_demo": "Chess / Free demo",
+      "make_your": "Make your",
+      "first_move": "first move.",
+      "think_ahead_": "Think Ahead.",
+      "play_smart_": "Play Smart.",
+      "master_the_game_": "Master the Game.",
+      "think_clearly_": "Think Clearly.",
+      "focus_better_": "Focus Better.",
+      "decide_confidently_": "Decide Confidently."
+    },
+    "EventInvitations_EventFacts": {
+      "date_and_time": " Date and time",
+      "venue": " Venue"
+    },
+    "EventInvitations_Countdown": {
+      "event_in_progress": "Event in progress",
+      "event_ended": "Event ended",
+      "registration_closes_in": "Registration closes in",
+      "event_starts_in": "Event starts in"
+    },
+    "EventInvitations_InvitationLogo": {
+      "inventive_sports": "Inventive Sports"
+    },
+    "EventInvitations_InvitationCard": {
+      "you_are_invited": "You are invited",
+      "featured": "Featured",
+      "register_now": "Register Now",
+      "view_event_details": "View Event Details",
+      "register_now_2": "Register Now ",
+      "view_event_details_2": "View Event Details "
+    },
+    "EventInvitations_EventsPage": {
+      "events": "Events",
+      "upcoming": "Upcoming ",
+      "get_ready_to_compete_connect_and_celebrate_sport": "Get ready to compete, connect and celebrate sports. Join our upcoming tournaments, championships and exciting academy events.",
+      "loading_upcoming_events": "Loading upcoming events…",
+      "try_again": "Try again",
+      "something_exciting_is_coming": "Something Exciting Is Coming!",
+      "our_next_sporting_event_is_in_the_making_stay_co": "Our next sporting event is in the making. Stay connected with Inventive Sports for upcoming tournaments, championships and exciting opportunities.",
+      "contact_us": "Contact Us ",
+      "instagram": " Instagram",
+      "event": "Event ",
+      "history": "History",
+      "loading_past_events": "Loading past events…",
+      "finished_events_will_appear_here": "Finished events will appear here."
+    },
+    "HomepageStory_Welcome": {
+      "inventive": "Inventive",
+      "welcome_to_inventive_sports": "Welcome to Inventive Sports",
+      "more_than_sports": "More Than Sports.",
+      "a_place_to_grow": "A Place to Grow.",
+      "get_to_know_the_academy": "Get to know the academy ",
+      "basketball_practice_on_the_academy_court": "Basketball practice on the academy court"
+    },
+    "HomepageStory_KineticJourney": {
+      "discover": "Discover",
+      "develop": "Develop",
+      "excel": "Excel",
+      "discover_develop_excel": "Discover, Develop, Excel"
+    },
+    "HomepageStory_Experience": {
+      "learn_the_skill": "Learn the Skill",
+      "practise_with_purpose": "Practise with Purpose",
+      "grow_with_confidence": "Grow with Confidence",
+      "how_students_learn": "How Students Learn",
+      "learning_through_action": "Learning Through Action."
+    },
+    "HomepageStory_FamilyPanels": {
+      "coaching_that_guides_practice": "Coaching That Guides Practice",
+      "training_with_a_clear_purpose": "Training with a Clear Purpose",
+      "confidence_that_grows_with_practice": "Confidence That Grows with Practice",
+      "for_families": "For Families",
+      "built_around_every_child": "Built Around Every Child."
+    },
+    "HomepageStory_TrainingRoadmap": {
+      "set_a_training_goal": "Set a Training Goal",
+      "find_the_right_session": "Find the Right Session",
+      "follow_your_child_s_progress": "Follow Your Child’s Progress",
+      "coaching_support": "Coaching Support",
+      "small_steps": "Small Steps.",
+      "big_progress": "Big Progress."
+    },
+    "HomepageStory_BeyondGame": {
+      "discipline": "Discipline",
+      "teamwork": "Teamwork",
+      "focus": "Focus",
+      "patience": "Patience",
+      "resilience": "Resilience",
+      "confidence": "Confidence",
+      "chess_training_at_the_academy": "Chess training at the academy",
+      "skills_for_life": "Skills For Life",
+      "the_game_ends": "The Game Ends.",
+      "the_learning_doesn_t": "The Learning Doesn’t."
+    },
+    "HomepageStory_ReviewCard": {
+      "g": "G",
+      "out_of_5_stars": " out of 5 stars",
+      "read_full_review": "Read Full Review "
+    },
+    "HomepageStory_ParentCarousel": {
+      "from_families": "From Families",
+      "real_experiences": "Real Experiences.",
+      "meaningful_progress": "Meaningful Progress.",
+      "parent_testimonials": "Parent testimonials",
+      "previous_testimonial": "Previous testimonial",
+      "next_testimonial": "Next testimonial",
+      "resume_autoplay": "Resume autoplay",
+      "pause_autoplay": "Pause autoplay"
+    },
+    "HomepageStory_CommunityReviews": {
+      "inventive_chess_academy": "Inventive Chess Academy",
+      "what_our_community_says": "What Our Community Says.",
+      "google_maps_reviews": "Google Maps Reviews"
+    },
+    "HomepageStory_HomepageStory": {
+      "a_skater_practising_on_the_academy_court": "A skater practising on the academy court"
+    },
+    "Marketplace_EventTime": {
+      "ist": " IST"
+    },
+    "Marketplace_Cards": {
+      "in_stock": "In stock",
+      "out_of_stock": "Out of stock",
+      "registration_open": "Registration open",
+      "registration_closed": "Registration closed"
+    },
+    "Marketplace_Highlights": {
+      "upcoming_events": "Upcoming Events",
+      "all_events": "All events ",
+      "featured_shop_products": "Featured Shop Products",
+      "browse_the_shop": "Browse the shop "
+    },
+    "Marketplace_Listings": {
+      "shop": "Shop",
+      "view_cart": " View cart",
+      "search": "Search",
+      "category": "Category",
+      "all_categories": "All categories",
+      "min_price": "Min price (₹)",
+      "max_price": "Max price (₹)",
+      "sort": "Sort",
+      "newest": "Newest",
+      "price_low_to_high": "Price low to high",
+      "price_high_to_low": "Price high to low",
+      "name": "Name",
+      "loading": "Loading…",
+      "no_products_match_these_filters": "No products match these filters.",
+      "ask_about_academy_gear": "Ask about academy gear ",
+      "previous": "Previous",
+      "page": "Page ",
+      "next": "Next",
+      "recommended": "Recommended"
+    },
+    "Marketplace_ContactForm": {
+      "event_registration": "Event registration",
+      "send_a_product_enquiry": "Send a product enquiry",
+      "full_name": "Full name",
+      "email": "Email",
+      "contact_number": "Contact number",
+      "i_agree_to_be_contacted_about_this_request_and_h": "I agree to be contacted about this request and have read the ",
+      "privacy_notice": "privacy notice",
+      "sending": "Sending…",
+      "register_now": "Register Now",
+      "send_enquiry": "Send enquiry"
+    },
+    "Marketplace_ListingDetail": {
+      "back_to": "Back to ",
+      "shop": "Shop",
+      "events": "Events",
+      "in_stock": "In stock",
+      "out_of_stock": "Out of stock",
+      "quantity": "Quantity",
+      "add_to_cart": "Add to cart",
+      "view_cart": "View cart ",
+      "ends": "Ends ",
+      "schedule": "Schedule",
+      "rules": "Rules",
+      "register_now": "Register Now ",
+      "register_now_2": "Register Now",
+      "registration_is_closed": "Registration is closed.",
+      "related_products": "Related products"
+    },
+    "Marketplace_Cart": {
+      "your_cart": "Your cart",
+      "continue_shopping": "Continue shopping",
+      "enquiry_received_reference": "Enquiry received. Reference ",
+      "loading_cart": "Loading cart…",
+      "your_cart_is_empty": "Your cart is empty.",
+      "unavailable": "Unavailable",
+      "quantity": "Quantity",
+      "remove": "Remove",
+      "this_quantity_is_unavailable": "This quantity is unavailable. ",
+      "use_available_quantity": "Use available quantity"
+    },
+    "PageMetadata_Breadcrumbs": {
+      "breadcrumb": "Breadcrumb",
+      "home": "Home"
+    },
+    "ProgrammeActivities_Rhythm": {
+      "pause": "Pause",
+      "play_eight_counts": "Play eight counts",
+      "start_pulse": "Start pulse",
+      "sound": " Sound ",
+      "on": "on",
+      "off": "off",
+      "play_the_phrase_or_select_a_count_to_practise_on": "Play the phrase or select a count to practise one movement."
+    },
+    "ProgrammePage_Credit": {
+      "illustrative_photo": "Illustrative photo · ",
+      "_resized": " · Resized"
+    },
+    "ProgrammePage_Gallery": {
+      "photo_gallery": "Photo gallery",
+      "close_photo": "Close photo"
+    },
+    "ProgrammePage_ProgrammePage": {
+      "_interactive_practice": " / Interactive practice",
+      "programme": " programme",
+      "book_a_free_demo": "Book a Free Demo ",
+      "try_the_activity": "Try the activity ",
+      "programme_overview": "Programme overview",
+      "_training_objectives": " / Training objectives",
+      "training_areas": "Training areas",
+      "skills_you_will_develop": "Skills you will develop",
+      "training_stages": "Training stages",
+      "the_learning_journey": "The learning journey",
+      "coaching_approach": "Coaching approach",
+      "inside_rehearsal": "Inside rehearsal",
+      "inside_training": "Inside training",
+      "example_session": "Example session",
+      "beyond": "Beyond ",
+      "frequently_asked_questions": "Frequently asked questions",
+      "free_demo": "Free demo",
+      "related_programmes": "Related programmes"
+    },
+    "ScrollMotion_ScrollChrome": {
+      "back_to_top": "Back to top"
+    },
+    "SportsMosaic_MosaicRow": {
+      "explore_programme": "Explore Programme "
+    }
+  },
+  "links": {
+    "Brand_home": "/",
+    "Navbar_book_demo": "/book-demo",
+    "EnquiryForm_privacy_policy": "/privacy-policy",
+    "Hero_sports_indoor": "/sports/indoor",
+    "CTA_book_demo": "/book-demo",
+    "Home_book_demo": "/book-demo",
+    "CategoryPage_home": "/",
+    "SportPage_home": "/",
+    "Contact_school_programmes": "/school-programmes",
+    "Footer_https_firstzonemarketing_com": "https://firstzonemarketing.com/",
+    "App_home": "/",
+    "Closing_book_demo": "/book-demo",
+    "Closing_sports_indoor": "/sports/indoor",
+    "Closing_contact": "/contact",
+    "EventsPage_contact": "/contact",
+    "Welcome_about": "/about",
+    "Highlights_events": "/events",
+    "Highlights_shop": "/shop",
+    "Listings_shop_cart": "/shop/cart",
+    "Listings_contact": "/contact",
+    "ContactForm_privacy_policy": "/privacy-policy",
+    "ListingDetail_shop_cart": "/shop/cart",
+    "Cart_shop": "/shop",
+    "Breadcrumbs_home": "/"
+  }
+}

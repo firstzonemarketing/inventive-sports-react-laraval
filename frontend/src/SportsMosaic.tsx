@@ -1,3 +1,4 @@
+import {useWording} from './SiteLayout';
 import {useLayoutEffect, useRef, useState, type CSSProperties} from 'react';
 import {motion, useReducedMotion} from 'framer-motion';
 import {ArrowUpRight} from 'lucide-react';
@@ -7,6 +8,8 @@ import {ProgrammeImage} from './ProgrammeImage';
 import './sports-mosaic.css';
 
 function MosaicRow({sports, row}: {sports: Sport[]; row: number}) {
+  const wording = useWording("SportsMosaic_MosaicRow");
+
   const [active, setActive] = useState<number | null>(null);
   const reduced = useReducedMotion();
   const previewTap = useRef(false);
@@ -51,7 +54,7 @@ function MosaicRow({sports, row}: {sports: Sport[]; row: number}) {
             <h2>{sport.name}</h2>
             <div className="mosaic-reveal"><div>
               <p>{sport.description?.split(/(?<=[.!?])\s+/)[0]}</p>
-              <span>Explore Programme <ArrowUpRight size={19} aria-hidden="true"/></span>
+              <span>{wording("explore_programme")}<ArrowUpRight size={19} aria-hidden="true"/></span>
             </div></div>
           </div>
         </Link>
